@@ -346,13 +346,35 @@ function completeTask(id){
 
 function bumpProgress(){
   const o = state.onboarding;
-  if (o.done >= o.total) return;
+  if (o.done >= o.total || !o.next) return;
+
+  const gained = Number(String(o.next.points).replace(/\s/g, '')) || 500;
+  o.used = o.used || [o.next.title];
   o.done += 1;
-  o.points = String(Number(o.points.replace(/\s/g, '')) + Number(o.next.points));
-  o.next = o.done >= o.total ? null : o.next;
+  o.points = String(Number(String(o.points).replace(/\s/g, '')) + gained);
+
+  if (o.done >= o.total){
+    o.next = null;
+  } else {
+    const pool = POOL.filter(t => t !== o.next.title && !o.used.includes(t));
+    const title = pool[0] || o.next.title;
+    o.used.push(title);
+    o.next = { title, min: '1 мин', points: '500' };
+  }
+
   renderProgress();
-  toast(`<b>+${Number(o.next ? 0 : 500)} баллов</b> зачислено за шаг`);
+  toast(`<b>+${gained} баллов</b> зачислено за шаг`);
 }
+
+const POOL = [
+  'Изучите условия тарифа',
+  'Пополнить счёт',
+  'Защитите бизнес от блокировок',
+  'Перевести без комиссии с подпиской',
+  'Подключить налоговую копилку',
+  'Настроить шаблоны платежей',
+  'Добавить второго пользователя'
+];
 
 document.addEventListener('click', (e) => {
   const act = e.target.closest('[data-act]');
