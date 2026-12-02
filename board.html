@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Альфа-Бизнес — макетные экраны</title>
+<style>
+  :root{
+    --ink:#14171C; --ink-2:#5A616D; --ink-3:#8A909B;
+    --bg:#EDEEF1; --surface:#fff; --line:#E3E6EB;
+    --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Inter","Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:14px;line-height:20px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,p,ul{margin:0}
+  ul{padding-left:18px}
+  li{margin:2px 0}
+
+  .board{max-width:1720px;margin:0 auto;padding:56px 48px 80px}
+
+  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding-bottom:28px;border-bottom:1px solid #DDE0E6}
+  .head h1{font-size:34px;line-height:40px;letter-spacing:-.035em;font-weight:600;max-width:760px}
+  .head p{margin-top:10px;color:var(--ink-2);font-size:14px;max-width:640px}
+  .head__meta{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--ink-3);text-align:right;white-space:nowrap}
+  .head__meta b{color:var(--ink);font-weight:600;font-size:13px}
+
+  .block{margin-top:56px}
+  .block__head{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+  .block__num{
+    font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:#fff;background:var(--ink);border-radius:6px;padding:3px 7px;
+  }
+  .block__title{font-size:20px;font-weight:600;letter-spacing:-.02em}
+  .block__sub{font-size:13px;color:var(--ink-3);margin-left:auto}
+
+  .frame{background:#fff;border-radius:18px;box-shadow:0 1px 2px rgba(16,24,40,.06),0 12px 32px rgba(16,24,40,.06);overflow:hidden}
+  .frame img{display:block;width:100%;height:auto}
+
+  .screen{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}
+  .screen + .screen{margin-top:28px}
+  .screen__notes{padding-top:6px}
+  .screen__label{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);font-weight:600}
+  .screen__name{font-size:16px;font-weight:600;letter-spacing:-.01em;margin-top:4px}
+  .screen__notes p{font-size:13px;color:var(--ink-2);margin-top:10px}
+  .screen__notes ul{font-size:13px;color:var(--ink-2);margin-top:10px}
+  .screen__notes li::marker{color:#B6BBC4}
+
+  .states{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .state .frame{border-radius:14px}
+  .state__cap{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+  .state__cap b{font-size:14px;font-weight:600}
+  .state__cap span{font-size:12.5px;color:var(--ink-3)}
+
+  .mobiles{display:grid;grid-template-columns:repeat(2,390px);gap:32px}
+  .phone{border-radius:38px;padding:10px;background:#0E1014;box-shadow:0 20px 50px rgba(16,24,40,.24)}
+  .phone .frame{border-radius:30px}
+  .phone__cap{margin-top:14px;font-size:12.5px;color:var(--ink-2)}
+
+  .components{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .comp{padding:26px;display:flex;align-items:center;justify-content:center;background:#FBFBFD}
+  .comp img{max-width:100%;max-height:300px;width:auto;height:auto;border-radius:12px}
+  .comp--wide{grid-column:1 / -1}
+  .comp--wide img{max-height:none;width:100%}
+  .comp--tall{min-height:380px}
+
+  .notes{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .note{background:#fff;border-radius:16px;padding:20px 22px}
+  .note h3{font-size:13px;font-weight:600;margin-bottom:8px}
+  .note p{font-size:12.5px;color:var(--ink-2)}
+
+  @media print{
+    body{background:#fff}
+    .board{padding:0}
+    .frame{box-shadow:none;border:1px solid #E3E6EB}
+  }
+</style>
+</head>
+<body>
+<div class="board">
+
+  <header class="head">
+    <div>
+      <h1>Дашборд: объединение «Дел в работе» и «Рекомендуем»</h1>
+      <p>Тестовое задание на позицию старшего продуктового дизайнера, Альфа-Бизнес. Ниже — экраны решения, состояния и применённые компоненты.</p>
+    </div>
+    <div class="head__meta">
+      <span><b>Малецкий Вячеслав</b></span>
+      <span>Старший продуктовый дизайнер</span>
+      <span>декабрь 2026</span>
+    </div>
+  </header>
+
+  <section class="block">
+    <div class="block__head">
+      <span class="block__num">01</span>
+      <span class="block__title">Основной экран</span>
+      <span class="block__sub">Дашборд, 1600 × 1203</span>
+    </div>
+
+    <div class="screen">
+      <div class="frame"><img src="exports/01-dashboard-default.png" alt="Дашборд с объединённым разделом «Дела»"></div>
+      <aside class="screen__notes">
+        <span class="screen__label">Экран 1</span>
+        <div class="screen__name">Дела: одна очередь, три уровня громкости</div>
+        <p>Срочное дело вынесено в отдельную область внутри раздела: тёмная карточка, дедлайн и сумма — читается за полсекунды.</p>
+        <ul>
+          <li>Ниже — очередь остальных дел с суммами и переходом в карточку.</li>
+          <li>Справа — прогресс онбординга и следующая рекомендация.</li>
+          <li>Вкладка «Рекомендуем» переименована в «Дела», чтобы у сценария была одна точка входа.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="block__head">
+      <span class="block__num">02</span>
+      <span class="block__title">Состояния раздела</span>
+      <span class="block__sub">четыре сценария наполнения</span>
+    </div>
+
+    <div class="states">
+      <div class="state">
+        <div class="state__cap"><b>Срочных нет</b><span>наверху — рекомендация</span></div>
+        <div class="frame"><img src="exports/03-dashboard-no-urgent.png" alt="Состояние без срочных дел"></div>
+      </div>
+      <div class="state">
+        <div class="state__cap"><b>Перегруз</b><span>10 дел, часть скрыта</span></div>
+        <div class="frame"><img src="exports/02-dashboard-urgent-only.png" alt="Состояние перегруза"></div>
+      </div>
+      <div class="state">
+        <div class="state__cap"><b>Новый клиент</b><span>0 дел, онбординг 0/7</span></div>
+        <div class="frame"><img src="exports/04-dashboard-new-client.png" alt="Состояние нового клиента"></div>
+      </div>
+      <div class="state">
+        <div class="state__cap"><b>Пусто</b><span>всё закрыто, 7/7</span></div>
+        <div class="frame"><img src="exports/05-dashboard-empty.png" alt="Пустое состояние"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="block__head">
+      <span class="block__num">03</span>
+      <span class="block__title">Все дела</span>
+      <span class="block__sub">масштабирование раздела</span>
+    </div>
+    <div class="screen">
+      <div class="frame"><img src="exports/06-all-deals.png" alt="Экран «Все дела» с фильтрами и группировкой"></div>
+      <aside class="screen__notes">
+        <span class="screen__label">Экран 2</span>
+        <div class="screen__name">Полный список с фильтрами и массовыми действиями</div>
+        <p>Тот же раздел, но на весь экран: сгруппированные дела, фильтры по типу, поиск и панель массовых действий.</p>
+        <ul>
+          <li>Группы повторяют приоритет: «Требует вас сейчас» → «Платежи» → «Отправка» → «Черновики» → «Рекомендуем».</li>
+          <li>Массовые действия появляются только после выбора.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="block__head">
+      <span class="block__num">04</span>
+      <span class="block__title">Мобильная версия</span>
+      <span class="block__sub">390 × 844</span>
+    </div>
+
+    <div class="mobiles">
+      <div>
+        <div class="phone"><div class="frame"><img src="exports/07-mobile-default.png" alt="Мобильный дашборд"></div></div>
+        <div class="phone__cap">Основной экран: срочное дело, очередь, прогресс онбординга</div>
+      </div>
+      <div>
+        <div class="phone"><div class="frame"><img src="exports/08-mobile-empty.png" alt="Мобильный экран, пустое состояние"></div></div>
+        <div class="phone__cap">Пустое состояние: всё закрыто, награда получена</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="block__head">
+      <span class="block__num">05</span>
+      <span class="block__title">Компоненты</span>
+      <span class="block__sub">из чего собраны экраны</span>
+    </div>
+
+    <div class="components">
+      <div class="frame comp comp--wide"><img src="exports/11-component-focus.png" alt="Карточка срочного дела"></div>
+      <div class="frame comp comp--tall"><img src="exports/10-component-progress.png" alt="Карточка онбординга"></div>
+      <div class="frame comp comp--tall"><img src="exports/09-widget-forecast.png" alt="Виджет «Впереди»"></div>
+      <div class="frame comp comp--tall"><img src="exports/13-widget-gap.png" alt="Виджет «Впереди» в состоянии нехватки денег"></div>
+      <div class="frame comp comp--wide"><img src="exports/12-component-row.png" alt="Строка дела"></div>
+    </div>
+  </section>
+
+  <section class="notes">
+    <div class="note">
+      <h3>Один список вместо двух блоков</h3>
+      <p>Дела и рекомендации — это одинаковые по смыслу объекты: «что сделать». Отличаются только последствия и срок. Поэтому они живут в одной очереди, а не в двух параллельных блоках.</p>
+    </div>
+    <div class="note">
+      <h3>Срочное — отдельная область</h3>
+      <p>Тёмная карточка сверху собирает в себе минимум: что сделать, на какую сумму, сколько времени осталось, одно действие. Всё остальное уходит в очередь.</p>
+    </div>
+    <div class="note">
+      <h3>Прогресс — не список</h3>
+      <p>Онбординг не соревнуется за внимание в общем списке: он живёт в компактной карточке прогресса, а его шаг попадает в очередь только когда это уместно.</p>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

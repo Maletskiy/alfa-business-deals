@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Альфа-Бизнес — Дела (мобильный)</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body class="m">
+
+<div class="m-app">
+
+  <div class="m-status">
+    <span>9:41</span>
+    <span class="m-status__right">
+      <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+      <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.1-1.2C13.2 1.5 10.7.5 8 .5S2.8 1.5.9 3.4L2 4.6c1.6-1.5 3.7-2.4 6-2.4Z"/><path d="M8 5.5c1.4 0 2.7.5 3.7 1.4l1.1-1.2C11.5 4.5 9.8 3.8 8 3.8s-3.5.7-4.8 1.9l1.1 1.2C5.3 6 6.6 5.5 8 5.5Z"/><circle cx="8" cy="9.4" r="1.5"/></svg>
+      <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".5" y=".5" width="21" height="11" rx="3.2" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="16" height="8" rx="2" fill="currentColor"/><path d="M23 4.2v3.6c.8-.3 1.3-1 1.3-1.8s-.5-1.5-1.3-1.8Z" fill="currentColor" opacity=".5"/></svg>
+    </span>
+  </div>
+
+  <header class="m-top">
+    <a class="m-brand" href="#">
+      <svg width="24" height="24" viewBox="0 0 26 26"><rect width="26" height="26" rx="8" fill="#EF3124"/><path d="M8.2 18.4 13 7.6l4.8 10.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.6 15.1h4.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </a>
+    <button class="m-org">
+      <span class="m-org__avatar">Г</span>
+      <span class="m-org__text">Город Наташино<small>Наб. реки И.Д.</small></span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <button class="m-bell" aria-label="Уведомления">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 9a6 6 0 1 1 12 0c0 4 1.5 5.5 1.5 5.5h-15S6 13 6 9Z"/><path d="M10 18.5a2 2 0 0 0 4 0"/></svg>
+      <i class="m-bell__dot"></i>
+    </button>
+  </header>
+
+  <main class="m-scroll">
+
+    <section class="m-balance">
+      <span class="m-balance__label">Остаток на счетах</span>
+      <span class="m-balance__sum">12 570 880,95 <b>RUB</b></span>
+      <div class="m-balance__row">
+        <button class="m-pill">+ Платёж</button>
+        <button class="m-pill">Счёт</button>
+        <button class="m-pill">Выписка</button>
+      </div>
+    </section>
+
+    <section class="m-deals">
+      <div class="m-deals__head">
+        <h2 class="m-deals__title">Дела <span class="m-deals__count" data-count>7</span></h2>
+        <a class="m-deals__all" href="all.html">Все</a>
+      </div>
+      <div class="m-deals__body" data-body></div>
+    </section>
+
+    <section class="m-feed">
+      <h2 class="m-feed__title">Лента</h2>
+      <ul class="m-ops">
+        <li class="m-op"><span class="m-op__ico m-op__ico--in">↓</span><span class="m-op__main"><b>Поступление</b><small>ООО «Темп» · 4471</small></span><span class="m-op__sum m-op__sum--in">+ 340 000 ₽</span></li>
+        <li class="m-op"><span class="m-op__ico">↑</span><span class="m-op__main"><b>Оплата счёта</b><small>ООО «Прайд» · 89</small></span><span class="m-op__sum">− 45 000 ₽</span></li>
+        <li class="m-op"><span class="m-op__ico">↑</span><span class="m-op__main"><b>Комиссия</b><small>Тариф «Простой»</small></span><span class="m-op__sum">− 1 290 ₽</span></li>
+      </ul>
+    </section>
+
+    <div class="m-spacer"></div>
+  </main>
+
+  <nav class="m-tabs">
+    <a class="m-tab m-tab--on" href="#">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 11.5 12 4.5l8 7V20H4z"/></svg>
+      Главная
+    </a>
+    <a class="m-tab" href="#">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M3 10h18"/></svg>
+      Платежи
+    </a>
+    <a class="m-tab" href="all.html">
+      <span class="m-tab__badge">7</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.5l2.4 2.4 4.6-5"/></svg>
+      Дела
+    </a>
+    <a class="m-tab" href="#">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg>
+      Профиль
+    </a>
+  </nav>
+
+</div>
+
+<script src="mobile.js"></script>
+</body>
+</html>
