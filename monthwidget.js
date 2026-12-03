@@ -39,7 +39,7 @@
     var data = MONTHS[month];
     current = month;
     label.textContent = month;
-    title.innerHTML = 'Дела в <span data-month-label>' + IN[month] + '</span>';
+    label.textContent = IN[month];
     card.classList.toggle('forecast--empty', !data.deals.length);
 
     list.innerHTML = data.deals.map(function (d) {
@@ -74,10 +74,22 @@
       '" role="option" data-month="' + m + '">' + m + '</button>';
   }).join('');
 
+  var closing = null;
+  function openMenu() {
+    if (closing) { clearTimeout(closing); closing = null; }
+    menu.hidden = false;
+    btn.setAttribute('aria-expanded', 'true');
+    requestAnimationFrame(function () { menu.classList.add('is-open'); });
+  }
+  function closeMenu() {
+    if (menu.hidden) return;
+    btn.setAttribute('aria-expanded', 'false');
+    menu.classList.remove('is-open');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    closing = setTimeout(function () { menu.hidden = true; closing = null; }, reduce ? 0 : 180);
+  }
   btn.addEventListener('click', function () {
-    var open = menu.hidden;
-    menu.hidden = !open;
-    btn.setAttribute('aria-expanded', String(open));
+    if (menu.hidden) openMenu(); else closeMenu();
   });
 
   menu.addEventListener('click', function (e) {
@@ -87,12 +99,11 @@
       o.classList.toggle('forecast__option--on', o === opt);
     });
     render(opt.getAttribute('data-month'));
-    menu.hidden = true;
-    btn.setAttribute('aria-expanded', 'false');
+    closeMenu();
   });
 
   document.addEventListener('click', function (e) {
-    if (!card.contains(e.target)) { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+    if (!card.contains(e.target)) closeMenu();
   });
 
   render('декабрь');

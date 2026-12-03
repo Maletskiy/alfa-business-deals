@@ -82,14 +82,12 @@
 
         <section class="balance" aria-label="Счёт">
           <div class="balance__inner">
-            <div class="balance__sum-row">
-              <div class="balance__sum">12 570 880,95 RUB</div>
-              <a class="balance__points" href="#" aria-label="Альфа-баллы">
-                <span class="balance__points-badge">А</span>
-                <b>2 500</b>
-                <span class="balance__points-cap">баллов</span>
-              </a>
-            </div>
+            <div class="balance__sum">12 570 880,95 RUB</div>
+            <a class="balance__points" href="#" aria-label="Альфа-баллы">
+              <span class="balance__points-badge">А</span>
+              <span class="balance__points-text"><b>2 500 баллов</b><span>накоплено · награды</span></span>
+              <span class="balance__points-chev" data-icon="chevron-right"></span>
+            </a>
 
             <div class="balance__offer">
               <span class="balance__offer-plus"><img src="assets/balance/plus.png" alt="" width="48" height="48"></span>
@@ -115,6 +113,7 @@
                 <span class="tile__text"><b>Бизнес-карты</b><span>2 карты</span></span>
               </button>
             </div>
+
           </div>
 
           <div class="balance__links">
@@ -125,10 +124,12 @@
 
         <aside class="forecast" aria-label="Дела в месяце" data-month-card>
           <div class="forecast__head">
-            <button class="forecast__month" data-month-toggle aria-haspopup="listbox" aria-expanded="false">
-              <span class="forecast__title">Дела в <span data-month-label>декабре</span></span>
-              <span class="forecast__chev" data-icon="chevron-down"></span>
-            </button>
+            <span class="forecast__title">Дела в
+              <button class="forecast__month" data-month-toggle aria-haspopup="listbox" aria-expanded="false">
+                <span data-month-label>декабре</span>
+                <span class="forecast__chev" data-icon="chevron-down"></span>
+              </button>
+            </span>
             <div class="forecast__menu" data-month-menu hidden role="listbox"></div>
           </div>
 
