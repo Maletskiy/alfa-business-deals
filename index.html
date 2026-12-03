@@ -227,11 +227,11 @@
         <div class="table">
           <div class="table__head">
             <span class="cell cell--check"></span>
-            <span class="cell cell--name">Название компании</span>
-            <span class="cell cell--num">Номер</span>
-            <span class="cell cell--status">Статус</span>
-            <span class="cell cell--sum">Сумма</span>
-            <span class="cell cell--date">Дата</span>
+            <span class="cell cell--name">Название компании <span class="sort"><i></i><i></i></span></span>
+            <span class="cell cell--num">Номер <span class="sort"><i></i><i></i></span></span>
+            <span class="cell cell--status">Статус <span class="sort"><i></i><i></i></span></span>
+            <span class="cell cell--sum">Сумма <span class="sort sort--desc"><i></i><i></i></span></span>
+            <span class="cell cell--date">Дата <span class="sort"><i></i><i></i></span></span>
             <span class="cell cell--menu"></span>
           </div>
 
@@ -245,7 +245,7 @@
             <span class="cell cell--status"><span class="badge badge--ok">исполнен</span></span>
             <span class="cell cell--sum">−24 500,00 ₽</span>
             <span class="cell cell--date">27.04.2025</span>
-            <span class="cell cell--menu">⋯</span>
+            <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
             <span class="op-note">Оплата услуг под подготовке флористических композиций. НДС 20%</span>
           </div>
 
@@ -259,7 +259,7 @@
             <span class="cell cell--status"><span class="badge badge--ok">исполнен</span></span>
             <span class="cell cell--sum cell--in">+32 000,00 ₽</span>
             <span class="cell cell--date">27.04.2025</span>
-            <span class="cell cell--menu">⋯</span>
+            <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
           </div>
 
           <div class="table__row">
@@ -272,7 +272,7 @@
             <span class="cell cell--status"><span class="badge badge--ok">исполнен</span></span>
             <span class="cell cell--sum cell--in">+340 000,00 ₽</span>
             <span class="cell cell--date">26.04.2025</span>
-            <span class="cell cell--menu">⋯</span>
+            <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
             <span class="op-note">Оплата по договору 12/24 за поставку оборудования</span>
           </div>
 
@@ -286,8 +286,20 @@
             <span class="cell cell--status"><span class="badge">в обработке</span></span>
             <span class="cell cell--sum">−45 000,00 ₽</span>
             <span class="cell cell--date">26.04.2025</span>
-            <span class="cell cell--menu">⋯</span>
+            <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
           </div>
+        </div>
+
+        <div class="pagination">
+          <span class="pagination__total">Всего 19 операций</span>
+          <span class="pagination__pages">
+            <button class="pg pg--on">1</button>
+            <button class="pg">2</button>
+            <button class="pg">3</button>
+            <span class="pg pg--dots">…</span>
+            <button class="pg">19</button>
+            <button class="pg pg--next">›</button>
+          </span>
         </div>
       </section>
 
