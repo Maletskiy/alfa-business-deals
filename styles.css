@@ -325,16 +325,17 @@ h1,h2,h3,h4,p{margin:0}
   font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;
 }
 .tab--active .tab__count{background:var(--ink);color:#fff}
-.deals__tools{display:flex;align-items:center;gap:8px}
+.deals__tools{display:flex;align-items:center;gap:22px}
 .seg{
-  display:flex;gap:2px;padding:2px;border-radius:12px;background:#E7E9ED;
+  display:flex;gap:0;padding:2px;border-radius:14px;background:#E7E9ED;height:44px;box-sizing:border-box;
 }
 .seg__btn{
-  width:28px;height:28px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;
-  color:var(--ink-3);transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease);
+  width:40px;height:40px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;
+  color:rgba(3,3,6,.55);transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease);
 }
 .seg__btn:hover{color:var(--ink)}
-.seg__btn--on{background:var(--surface);color:var(--ink);box-shadow:var(--sh-1)}
+.seg__btn--on{background:var(--surface);color:var(--ink)}
+.seg__ic{width:20px;height:20px}
 .link{
   display:inline-flex;align-items:center;gap:2px;white-space:nowrap;
   font-size:14px;font-weight:500;color:rgba(3,3,6,.88);padding:4px 6px;border-radius:8px;
@@ -342,7 +343,7 @@ h1,h2,h3,h4,p{margin:0}
 }
 .link:hover{color:var(--ink);background:var(--surface-2)}
 .ghost-btn{
-  width:28px;height:28px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;color:var(--ink-3);
+  width:20px;height:20px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;color:var(--ink-3);
   transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease);
 }
 .ghost-btn:hover{background:var(--surface-2);color:var(--ink)}
@@ -658,9 +659,9 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 /* Иконочные контейнеры (иконки приходят из Figma) */
 .icon-btn__ic{width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center}
 .icon-btn__ic svg{width:100%;height:100%;display:block}
-.seg__ic{width:16px;height:16px;display:inline-flex;align-items:center;justify-content:center}
+.seg__ic{width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center}
 .seg__ic svg{width:100%;height:100%;display:block}
-.ghost-ic{width:16px;height:16px;display:inline-flex;align-items:center;justify-content:center}
+.ghost-ic{width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center}
 .ghost-ic svg{width:100%;height:100%;display:block}
 .nav__ico svg{width:100%;height:100%;display:block}
 .chip__ico svg{width:100%;height:100%;display:block}
