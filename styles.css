@@ -951,3 +951,24 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .deals__done-text span{font-size:12px;color:rgba(4,4,19,.55)}
 .deals__done-link{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-size:14px;color:#6D3BEF}
 .deals__done-link svg{width:16px;height:16px}
+
+/* Пройденный онбординг — компактная строка, а не блок */
+.deals__done{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  height:36px;padding:0;margin-top:4px;border-radius:0;background:none;
+  border-top:1px solid #E7E8EB;font-size:12px;line-height:16px;color:rgba(4,4,19,.55);
+}
+.deals__done:hover{border-top-color:rgba(15,25,55,.18)}
+.deals__done-text{display:inline;font-size:12px;line-height:16px}
+.deals__done-link{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:#6D3BEF;transition:color var(--t-fast) var(--ease)}
+.deals__done-link:hover{color:#4B23C4}
+.deals__done-link svg{width:12px;height:12px}
+
+/* Баллы: состояние «ноль» */
+.balance__points--zero{background:#F2F3F5;color:rgba(4,4,19,.55)}
+.balance__points--zero .balance__points-badge{background:rgba(4,4,19,.25)}
+.balance__points--zero .balance__points-text b{color:rgba(4,4,19,.55)}
+.balance__points--zero .balance__points-text span{color:rgba(4,4,19,.38)}
+.balance__points--zero .balance__points-chev{color:rgba(4,4,19,.38)}
+
+.progress[hidden]{display:none!important}

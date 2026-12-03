@@ -234,6 +234,15 @@ function renderProgress(compactNext){
   const dash = c * (o.done / o.total);
   const goal = 3500;
   const earned = Number(String(o.points).replace(/\s/g, ''));
+  const pill = document.querySelector('.balance__points');
+  if (pill){
+    const zero = !earned;
+    pill.classList.toggle('balance__points--zero', zero);
+    const sum = pill.querySelector('.balance__points-text b');
+    const cap = pill.querySelector('.balance__points-text span');
+    if (sum) sum.textContent = zero ? '0 баллов' : earned.toLocaleString('ru-RU') + ' баллов';
+    if (cap) cap.textContent = zero ? 'пока не начислено' : (done ? 'всего накоплено' : 'накоплено · награды');
+  }
 
   const ring = `
     <div class="ring">
@@ -253,8 +262,8 @@ function renderProgress(compactNext){
       strip.className = 'deals__done';
       strip.href = '#';
       strip.setAttribute('data-deals-done', '');
-      strip.innerHTML = '<span class="deals__done-badge">А</span>' +
-        '<span class="deals__done-text"><b>Онбординг пройден</b><span>Начислено ' + earned.toLocaleString('ru-RU') + ' баллов</span></span>' +
+      strip.innerHTML = '<span class="deals__done-text">Онбординг пройден · начислено ' +
+        earned.toLocaleString('ru-RU') + ' баллов</span>' +
         '<span class="deals__done-link">Награды' + ico.arrow + '</span>';
       list.appendChild(strip);
     }
