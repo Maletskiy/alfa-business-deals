@@ -30,7 +30,7 @@ window.ICONS = {
 
 
 window.paintIcons = function (root) {
-  (root || document).querySelectorAll('[data-icon]').forEach(function (el) {
+  ((root && root.querySelectorAll) ? root : document).querySelectorAll('[data-icon]').forEach(function (el) {
     var name = el.getAttribute('data-icon');
     if (window.ICONS[name]) el.innerHTML = window.ICONS[name];
   });

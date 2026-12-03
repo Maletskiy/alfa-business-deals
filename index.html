@@ -116,40 +116,28 @@
           </div>
         </section>
 
-        <aside class="forecast" aria-label="Платежи впереди">
+        <aside class="forecast" aria-label="Дела в месяце" data-month-card>
           <div class="forecast__head">
-            <span class="forecast__title">Впереди</span>
-            <span class="forecast__badge">декабрь</span>
+            <span class="forecast__title">Дела в декабре</span>
+            <button class="forecast__month" data-month-toggle aria-haspopup="listbox" aria-expanded="false">
+              <span class="forecast__chev" data-icon="chevron-down"></span>
+              <span class="forecast__chip" data-month-label>декабрь</span>
+            </button>
+            <div class="forecast__menu" data-month-menu hidden role="listbox"></div>
           </div>
 
-          <ul class="forecast__list">
-            <li class="forecast__row">
-              <span class="forecast__date">5</span>
-              <span class="forecast__name">Зарплата</span>
-              <span class="forecast__sum">420 000 ₽</span>
-            </li>
-            <li class="forecast__row">
-              <span class="forecast__date">10</span>
-              <span class="forecast__name">Налог по УСН</span>
-              <span class="forecast__sum">78 400 ₽</span>
-            </li>
-            <li class="forecast__row">
-              <span class="forecast__date">15</span>
-              <span class="forecast__name">Аренда офиса</span>
-              <span class="forecast__sum">120 000 ₽</span>
-            </li>
-          </ul>
+          <ul class="forecast__list" data-month-list></ul>
 
           <div class="forecast__total">
-            <span>Всего до 15 декабря</span>
-            <b>618 400 ₽</b>
+            <span data-month-total-label>Всего до 15 декабря</span>
+            <b data-month-total>618 400 ₽</b>
           </div>
 
-          <div class="forecast__note forecast__note--ok">
+          <div class="forecast__note" data-month-note>
             <span class="forecast__dot"></span>Денег хватает с запасом
           </div>
 
-          <a class="forecast__link" href="#">Календарь платежей <span>›</span></a>
+          <a class="forecast__link" href="#">Календарь платежей <span data-icon="chevron-right"></span></a>
         </aside>
 
         <aside class="offers" aria-label="Предложения">
@@ -363,5 +351,6 @@
 
 <script src="icons.js"></script>
 <script src="app.js"></script>
+<script src="monthwidget.js"></script>
 </body>
 </html>
