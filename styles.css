@@ -398,7 +398,7 @@ h1,h2,h3,h4,p{margin:0}
 .focus--growth::before{background:var(--blue)}
 .focus__eyebrow{
   display:inline-flex;align-items:center;gap:6px;
-  font-size:11px;line-height:14px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;
+  font-size:12px;line-height:16px;font-weight:600;letter-spacing:0;text-transform:none;
   color:var(--red-600);margin-bottom:4px;
 }
 .focus--growth .focus__eyebrow{color:var(--blue)}
@@ -548,7 +548,7 @@ h1,h2,h3,h4,p{margin:0}
   border-top:1px solid #E7E9EE;padding-top:11px;
   display:flex;flex-direction:column;gap:6px;
 }
-.progress__next-label{font-size:11px;line-height:14px;color:rgba(3,3,6,.50);text-transform:uppercase;letter-spacing:.4px;font-weight:700}
+.progress__next-label{font-size:12px;line-height:16px;color:rgba(3,3,6,.50);text-transform:none;letter-spacing:0;font-weight:600}
 .progress__next-title{font-size:14px;font-weight:500;line-height:18px}
 .progress__next-meta{font-size:12px;line-height:16px;color:rgba(3,3,6,.55)}
 .progress__reward{border-top:1px solid #E7E9EE;padding-top:11px;display:flex;flex-direction:column;gap:6px;margin-top:4px}
