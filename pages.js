@@ -1,62 +1,51 @@
-/* Экран «Все дела»: фильтры, поиск, массовый выбор */
+/* «Все дела»: фильтрация строк и счётчики */
+(function () {
+  var rows = Array.prototype.slice.call(document.querySelectorAll('.table__row[data-kind]'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-filters] [data-filter]'));
+  var counter = document.querySelector('.feed__count b');
+  var search = document.querySelector('.page--all .feed__search input');
+  var current = 'all';
 
-const groups = [...document.querySelectorAll('[data-group]')];
-const chips = [...document.querySelectorAll('[data-filter]')];
-const search = document.querySelector('.search input');
-const emptyBox = document.querySelector('[data-empty]');
-const bulk = document.querySelector('[data-bulk]');
-
-let filter = 'all';
-let query = '';
-
-function apply(){
-  let visible = 0;
-
-  groups.forEach((g) => {
-    const key = g.dataset.group;
-    const rows = [...g.querySelectorAll('.row')];
-    let shown = 0;
-
-    rows.forEach((r) => {
-      const text = r.innerText.toLowerCase();
-      const byFilter = filter === 'all' || filter === key;
-      const byQuery = !query || text.includes(query);
-      const ok = byFilter && byQuery;
-      r.style.display = ok ? '' : 'none';
-      if (ok) shown++;
+  function apply() {
+    var q = (search && search.value ? search.value : '').trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function (row) {
+      var okKind = current === 'all' || row.getAttribute('data-kind') === current;
+      var okText = !q || row.textContent.toLowerCase().indexOf(q) >= 0;
+      var visible = okKind && okText;
+      row.hidden = !visible;
+      if (visible) shown++;
     });
+    if (counter) counter.textContent = shown;
+  }
 
-    g.style.display = shown ? '' : 'none';
-    visible += shown;
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      current = chip.getAttribute('data-filter');
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      apply();
+    });
   });
 
-  emptyBox.hidden = visible > 0;
-}
+  if (search) search.addEventListener('input', apply);
 
-chips.forEach((c) => c.addEventListener('click', () => {
-  chips.forEach((x) => x.classList.toggle('fchip--on', x === c));
-  filter = c.dataset.filter;
+  document.querySelectorAll('.table__row').forEach(function (row) {
+    var box = row.querySelector('.checkbox');
+    if (!box) return;
+    box.addEventListener('click', function () {
+      box.classList.toggle('checkbox--on');
+    });
+  });
+
+  document.querySelectorAll('.table__head .cell--check .checkbox').forEach(function (box) {
+    box.addEventListener('click', function () {
+      var on = !box.classList.contains('checkbox--on');
+      box.classList.toggle('checkbox--on', on);
+      document.querySelectorAll('.table__row .checkbox').forEach(function (b) {
+        b.classList.toggle('checkbox--on', on);
+      });
+    });
+  });
+
   apply();
-}));
-
-search.addEventListener('input', () => {
-  query = search.value.trim().toLowerCase();
-  apply();
-});
-
-/* массовое выделение */
-const boxes = [...document.querySelectorAll('.row__check input')];
-boxes.forEach((b) => b.addEventListener('change', syncBulk));
-
-function syncBulk(){
-  const n = boxes.filter((b) => b.checked).length;
-  bulk.classList.toggle('is-on', n > 0);
-  bulk.querySelector('b').textContent = n;
-}
-
-document.querySelector('.bulkbar .btn--ghost').addEventListener('click', () => {
-  boxes.forEach((b) => { b.checked = false; });
-  syncBulk();
-});
-
-apply();
+})();
