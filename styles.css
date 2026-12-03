@@ -219,7 +219,7 @@ h1,h2,h3,h4,p{margin:0}
 .balance__offer-sub{font-size:12px;color:var(--ink-3)}
 .balance__offer-arrow{margin-left:auto;color:var(--ink-4);font-size:18px}
 
-.balance__tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.balance__tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
 .tile{
   display:flex;align-items:center;gap:10px;text-align:left;
   background:var(--surface-2);border-radius:var(--r-md);padding:10px 12px;
