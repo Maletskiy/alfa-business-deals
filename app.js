@@ -223,6 +223,11 @@ function plural(n){
 
 function renderProgress(compactNext){
   const box = $('[data-progress]');
+  const body = box.closest('.deals__body');
+  const oldStrip = document.querySelector('[data-deals-done]');
+  if (oldStrip) oldStrip.remove();
+  box.hidden = false;
+  if (body) body.classList.remove('is-wide');
   const o = state.onboarding;
   const done = o.done === o.total;
   const r = 24, c = 2 * Math.PI * r;
@@ -240,6 +245,19 @@ function renderProgress(compactNext){
     </div>`;
 
   if (done){
+    box.hidden = true;
+    if (body) body.classList.add('is-wide');
+    const list = $('[data-list]');
+    if (list && !list.querySelector('[data-deals-done]')){
+      const strip = document.createElement('a');
+      strip.className = 'deals__done';
+      strip.href = '#';
+      strip.setAttribute('data-deals-done', '');
+      strip.innerHTML = '<span class="deals__done-badge">А</span>' +
+        '<span class="deals__done-text"><b>Онбординг пройден</b><span>Начислено ' + earned.toLocaleString('ru-RU') + ' баллов</span></span>' +
+        '<span class="deals__done-link">Награды' + ico.arrow + '</span>';
+      list.appendChild(strip);
+    }
     box.className = 'progress progress--done';
     box.innerHTML = `
       <div class="progress__head">
