@@ -504,8 +504,10 @@ h1,h2,h3,h4,p{margin:0}
 /* Очередь */
 .queue{display:flex;flex-direction:column}
 .task{
+  position:relative;
   display:grid;
-  grid-template-columns:20px minmax(0,1fr) auto 16px;
+  grid-template-columns:20px minmax(0,1fr) auto;
+  padding-right:40px;
   align-items:center;
   gap:16px;
   padding:0 16px;
@@ -526,13 +528,16 @@ h1,h2,h3,h4,p{margin:0}
 .task__title{font-size:16px;font-weight:400;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .task__meta{font-size:14px;line-height:16px;color:rgba(4,4,19,.55);display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden}
 .task__meta .sep{width:3px;height:3px;border-radius:50%;background:var(--ink-4);flex:0 0 3px}
-.task__sum{font-size:16px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.task__sum{font-size:16px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;transition:transform var(--t) var(--ease)}
+.task:hover .task__sum{transform:translateX(-22px)}
 .task__chev{
-  width:16px;height:16px;display:inline-flex;align-items:center;justify-content:center;
-  color:var(--ink-3);opacity:0;transition:opacity var(--t-fast) var(--ease),transform var(--t-fast) var(--ease);
+  position:absolute;right:16px;top:50%;width:16px;height:16px;
+  display:inline-flex;align-items:center;justify-content:center;
+  color:var(--ink-3);opacity:0;transform:translate(10px,-50%);
+  transition:opacity var(--t) var(--ease),transform var(--t) var(--ease);
 }
 .task__chev .ic{font-size:18px;line-height:1;color:inherit}
-.task:hover .task__chev{opacity:1;transform:translateX(2px)}
+.task:hover .task__chev{opacity:1;transform:translate(0,-50%)}
 
 .task--leaving{
   animation:leave var(--t) var(--ease) forwards;
@@ -574,7 +579,7 @@ h1,h2,h3,h4,p{margin:0}
 /* Правая колонка: онбординг */
 .progress{
   align-self:start;
-  background:var(--surface);
+  background:linear-gradient(180deg,#FFFFFF 0%,#FCFBFF 58%,#F4F0FF 100%);
   border-radius:16px;
   padding:24px;
   display:flex;flex-direction:column;gap:16px;
@@ -610,7 +615,7 @@ h1,h2,h3,h4,p{margin:0}
 .progress__reward-head{display:flex;align-items:baseline;justify-content:space-between;font-size:12px;line-height:16px;color:rgba(3,3,6,.50)}
 .progress__reward-head b{font-size:12px;color:rgba(3,3,6,.88);font-weight:700}
 .bar{height:5px;border-radius:999px;background:#E3E6EC;overflow:hidden}
-.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#7C5CFF,#5B8DEF);transition:width var(--t-slow) var(--ease)}
+.bar i{display:block;height:100%;border-radius:999px;background:#6D3BEF;transition:width var(--t-slow) var(--ease)}
 .progress__reward-note{font-size:12px;line-height:16px;color:rgba(3,3,6,.50)}
 .progress__help{
   padding-top:10px;border-top:1px solid #E7E9EE;
