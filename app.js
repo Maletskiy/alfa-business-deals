@@ -15,7 +15,7 @@ const STATES = {
     tasks: [
       { id: 't1', kind: 'op', type: 'sign', urgent: true,
         title: 'Подписать платёж №1247', counterparty: 'ООО «Стройбаза»',
-        sum: '1 240 000 ₽', note: 'счёт 40702···1417', due: 'до 16:00', left: 'осталось 2 ч 14 мин',
+        sum: '1 240 000 ₽', note: 'счёт 40702···1417', due: 'до 16:00', left: 'Осталась 1 ч 14 мин',
         action: 'Подписать' },
       { id: 't2', kind: 'op', type: 'pay',
         title: 'Оплатить счёт №89', counterparty: 'ООО «Прайд»',
@@ -26,15 +26,18 @@ const STATES = {
       { id: 't4', kind: 'op', type: 'draft',
         title: 'Черновик: аренда офиса', counterparty: 'ООО «Сити-Плаза»',
         sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
-      { id: 't5', kind: 'op', type: 'pay',
-        title: 'Платёж вернулся: неверный БИК', counterparty: 'ИП Савельев А. Н.',
-        sum: '12 000 ₽', note: 'нужно исправить', action: 'Исправить' },
+      { id: 't5', kind: 'op', type: 'sign',
+        title: 'Подписать платёж №1248', counterparty: 'ООО «Разрушайбаза»',
+        sum: '78 400 ₽', note: 'счёт 40702···1417', action: 'Подписать' },
       { id: 't6', kind: 'op', type: 'draft',
-        title: 'Черновик: зарплатный реестр', counterparty: '12 сотрудников',
-        sum: '420 000 ₽', note: 'не отправлен', action: 'Открыть' },
+        title: 'Черновик: аренда офиса', counterparty: 'ООО «Сити-Плаза»',
+        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
       { id: 't7', kind: 'op', type: 'pay',
         title: 'Оплатить интернет и связь', counterparty: 'ПАО «Ростелеком»',
-        sum: '6 300 ₽', note: 'срок 1 декабря', action: 'Оплатить' }
+        sum: '6 300 ₽', note: 'срок 1 декабря', action: 'Оплатить' },
+      { id: 't8', kind: 'op', type: 'sign',
+        title: 'Подписать платёж №1249', counterparty: 'ООО «Вектор»',
+        sum: '56 000 ₽', note: 'срок завтра', action: 'Подписать' }
     ],
     onboarding: { done: 2, total: 7, points: '1 000',
       next: { title: 'Защитите бизнес от блокировок', min: '1 мин', points: '500' } }
@@ -121,7 +124,7 @@ const STATES = {
   }
 };
 
-const VISIBLE_QUEUE = 3;
+const VISIBLE_QUEUE = 5;
 
 const $  = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -138,20 +141,19 @@ function fmtTask(t){
 
 function renderFocus(t){
   const growth = t.kind === 'growth';
+  const right = [];
+  if (t.left) right.push(`<span class="focus__timer">${t.left}</span>`);
+  if (growth) right.push('<span class="focus__timer">1 мин</span>');
+  right.push(`<span class="focus__sum ${growth ? 'focus__sum--points' : ''}">${t.sum}</span>`);
   return `
-  <article class="focus ${growth ? 'focus--growth' : (t.urgent ? 'focus--dark' : '')}" data-task="${t.id}">
-    <div class="focus__main">
-      <div class="focus__eyebrow">
-        <span class="focus__pulse"></span>
-        ${growth ? 'Рекомендуем' : 'Срочно'}${t.due ? ' · ' + t.due : ''}
+  <article class="focus ${growth ? 'focus--growth' : 'focus--dark'}" data-task="${t.id}">
+    <div class="focus__row">
+      <div class="focus__main">
+        <span class="focus__eyebrow">${growth ? 'Рекомендуем' : 'Срочно'}${t.due ? ' · ' + t.due : ''}</span>
+        <span class="focus__title">${t.title}</span>
+        <span class="focus__sub">${growth ? t.counterparty : [t.counterparty, t.note].filter(Boolean).join('<span class="sep"></span>')}</span>
       </div>
-      <h3 class="focus__title">${t.title}</h3>
-      <div class="focus__sub">${growth ? t.counterparty : [t.counterparty, t.note].filter(Boolean).join('<span class="sep"></span>')}</div>
-      <div class="focus__foot">
-        <span class="focus__sum ${growth ? 'focus__sum--points' : ''}">${t.sum}</span>
-        ${t.left ? `<span class="focus__timer">${t.left}</span>` : ''}
-        ${growth ? `<span class="focus__timer focus__timer--soft">1 мин</span>` : ''}
-      </div>
+      <div class="focus__right">${right.join('')}</div>
     </div>
     <div class="focus__actions">
       <button class="btn ${growth ? 'btn--soft' : 'btn--primary'}" data-act="${t.action}">${t.action}</button>
@@ -179,6 +181,8 @@ function renderList(){
 
   const urgent = tasks.find(t => t.urgent);
   const focus = focusGrowth || urgent;
+  const priority = document.querySelector('.priority');
+  if (priority) priority.style.display = (focus || tasks.length) ? '' : 'none';
   const rest = tasks.filter(t => t !== focus);
 
   if (!focus && !tasks.length){
@@ -273,16 +277,12 @@ function renderProgress(compactNext){
       </div>
     </div>
 
-    <div class="progress__steps" aria-hidden="true">
-      ${Array.from({length:o.total},(_,i)=>`<span class="step ${i < o.done ? 'step--done' : ''}"></span>`).join('')}
-    </div>
-
     ${compactNext ? '' : `<div class="progress__next">
-      <span class="progress__next-label">Следующий шаг · +${o.next.points} баллов</span>
+      <span class="progress__next-label">Следующий шаг<span class="progress__points">+${o.next.points}</span></span>
       <span class="progress__next-title">${o.next.title}</span>
       <span class="progress__next-meta">${o.next.min}${nextHint(o.next)}</span>
     </div>
-    <button class="btn btn--outline btn--wide" data-next>Выполнить</button>`}
+    <button class="btn btn--dark btn--wide" data-next>Выполнить за 1 минуту</button>`}
 
     <div class="progress__reward">
       <div class="progress__reward-head">

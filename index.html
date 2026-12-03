@@ -185,7 +185,18 @@
 
         <div class="deals__body">
 
-          <div class="deals__list" data-list></div>
+          <div class="deals__card">
+            <div class="priority" role="tablist" aria-label="Приоритет дел">
+              <button class="pchip pchip--on" role="tab" aria-selected="true">Все<span class="pchip__num">8</span></button>
+              <button class="pchip" role="tab" aria-selected="false">Оплатить<span class="pchip__num">1</span></button>
+              <button class="pchip" role="tab" aria-selected="false">Подписать<span class="pchip__num pchip__num--red">3</span></button>
+              <button class="pchip" role="tab" aria-selected="false">Отправить<span class="pchip__num">2</span></button>
+              <button class="pchip pchip--muted" role="tab" aria-selected="false">Доработать</button>
+              <button class="pchip pchip--muted" role="tab" aria-selected="false">Отклонённые</button>
+              <button class="pchip pchip--muted" role="tab" aria-selected="false">Черновики<span class="pchip__num">1</span></button>
+            </div>
+            <div class="deals__list" data-list></div>
+          </div>
 
           <aside class="progress" data-progress aria-label="Онбординг"></aside>
 
