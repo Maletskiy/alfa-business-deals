@@ -39,7 +39,7 @@
     var data = MONTHS[month];
     current = month;
     label.textContent = month;
-    title.textContent = 'Дела в ' + IN[month];
+    title.innerHTML = 'Дела в <span data-month-label>' + IN[month] + '</span>';
     card.classList.toggle('forecast--empty', !data.deals.length);
 
     list.innerHTML = data.deals.map(function (d) {

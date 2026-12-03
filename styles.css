@@ -262,7 +262,7 @@ h1,h2,h3,h4,p{margin:0}
 .forecast__head{position:relative;display:flex;align-items:center;gap:4px;height:19px}
 .forecast__title{font-size:16px;line-height:19px;font-weight:700;color:rgba(3,3,6,.88)}
 .forecast__month{
-  display:inline-flex;align-items:center;gap:8px;margin-left:auto;height:20px;
+  display:inline-flex;align-items:center;gap:4px;height:20px;
 }
 .forecast__chev{width:16px;height:16px;display:inline-flex;color:#AEB4BD}
 .forecast__chev svg{width:100%;height:100%;display:block}
@@ -278,6 +278,9 @@ h1,h2,h3,h4,p{margin:0}
   display:flex;flex-direction:column;gap:2px;
 }
 .forecast__menu[hidden]{display:none}
+.forecast__menu{animation:menuIn 200ms var(--ease)}
+@keyframes menuIn{from{opacity:0;transform:translateY(-4px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.forecast__menu{animation:none}}
 .forecast__option{
   height:32px;padding:0 10px;border-radius:8px;display:flex;align-items:center;justify-content:space-between;
   font-size:14px;line-height:20px;color:rgba(3,3,6,.88);
@@ -292,7 +295,7 @@ h1,h2,h3,h4,p{margin:0}
 .forecast__row-sum{font-size:14px;line-height:20px;font-weight:700;color:rgba(3,3,6,.88);margin-left:auto;white-space:nowrap}
 .forecast__total{
   display:flex;align-items:baseline;justify-content:space-between;gap:8px;
-  border-top:1px solid rgba(15,25,55,.1);padding-top:16px;margin-top:auto;
+  border-top:1px solid rgba(15,25,55,.1);padding-top:16px;
 }
 .forecast__total span{font-size:12px;line-height:16px;color:rgba(3,3,6,.5)}
 .forecast__total b{font-size:16px;line-height:19px;font-weight:700;color:#030306}
@@ -302,7 +305,8 @@ h1,h2,h3,h4,p{margin:0}
 }
 .forecast__dot{width:6px;height:6px;border-radius:50%;background:currentColor;flex:0 0 6px}
 .forecast__note--warn{background:#FFFAEB;color:#B54708}
-.forecast__link{display:flex;align-items:center;justify-content:space-between;font-size:14px;line-height:20px;color:rgba(3,3,6,.88);margin-top:auto}
+.forecast__link{display:flex;align-items:center;justify-content:space-between;font-size:14px;line-height:20px;color:rgba(4,4,19,.55);margin-top:auto;transition:color var(--t-fast) var(--ease)}
+.forecast__link:hover{color:rgba(3,3,6,.88)}
 .forecast__link span{width:16px;height:16px;display:inline-flex;color:rgba(3,3,6,.45)}
 .forecast__link span svg{width:100%;height:100%;display:block}
 
@@ -311,6 +315,27 @@ h1,h2,h3,h4,p{margin:0}
 .forecast__empty{display:flex;flex-direction:column;gap:6px;padding:2px 0 4px}
 .forecast__empty-title{font-size:14px;line-height:20px;color:rgba(3,3,6,.88)}
 .forecast__empty-sub{font-size:12px;line-height:16px;color:rgba(3,3,6,.5)}
+
+.offers{display:grid;grid-template-rows:repeat(3,1fr);gap:12px;min-width:0}
+.offer{
+  position:relative;overflow:hidden;min-height:0;
+  border-radius:16px;padding:18px 20px;
+  display:flex;align-items:flex-start;
+  transition:transform var(--t) var(--ease),box-shadow var(--t) var(--ease);
+}
+.offer:hover{transform:translateY(-1px);box-shadow:var(--sh-2)}
+.offer__text{display:flex;flex-direction:column;gap:4px;z-index:1;max-width:214px}
+.offer__text b{font-size:14px;font-weight:700;line-height:20px}
+.offer__text span{font-size:14px;line-height:18px;color:rgba(4,4,19,.55)}
+.offer__art{
+  position:absolute;right:0;top:0;width:64px;height:120px;pointer-events:none;
+  background:url("assets/offers/gift.png") right top/64px 120px no-repeat;
+  background-image:image-set(url("assets/offers/gift.png") 1x, url("assets/offers/gift@2x.png") 2x);
+}
+
+.offer--blue{background:#ABCEFF}
+.offer--purple{background:#E5BCFA}
+.offer--pink{background:#FCB2C6}
 
 /* ------------------------------------------------------------
    Раздел «Дела»
@@ -369,7 +394,7 @@ h1,h2,h3,h4,p{margin:0}
 
 .deals__body{
   display:grid;
-  grid-template-columns:884px 340px;
+  grid-template-columns:minmax(0,1fr) 340px;
   gap:24px;
   padding:0;
   align-items:start;
@@ -840,3 +865,27 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .checkbox--on{border-color:rgba(3,3,6,.88);background:rgba(3,3,6,.88) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3.2L15 7' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px 14px no-repeat}
 
 .forecast__note--calm{background:#F7F8FA;color:rgba(4,4,19,.55)}
+
+/* Строка суммы и Альфа-баллы в карточке баланса */
+.balance__sum-row{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.balance__points{
+  display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px 0 6px;flex:0 0 auto;
+  border-radius:10px;background:#F3F0FF;color:#6D3BEF;
+  transition:background var(--t-fast) var(--ease),transform var(--t-fast) var(--ease);
+}
+.balance__points:hover{background:#E9E3FF;transform:translateY(-1px)}
+.balance__points-badge{
+  width:20px;height:20px;border-radius:50%;background:#6D3BEF;color:#fff;
+  font-size:11px;line-height:20px;font-weight:700;text-align:center;flex:0 0 20px;
+}
+.balance__points b{font-size:14px;line-height:20px;font-weight:700}
+.balance__points-cap{font-size:14px;line-height:20px;font-weight:400;color:rgba(109,59,239,.72)}
+
+/* Ховеры мелких элементов */
+.forecast__option{transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease)}
+.forecast__month{transition:opacity var(--t-fast) var(--ease)}
+.forecast__month:hover{opacity:.72}
+.balance__link,.tile,.fchip,.pg,.th__chev,.balance__offer-close{transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease),opacity var(--t-fast) var(--ease)}
+.balance__offer-close:hover{opacity:.6}
+.pg:hover{background:rgba(15,25,55,.06)}
+.tile:hover .tile__text b{color:#000}

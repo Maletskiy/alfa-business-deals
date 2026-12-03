@@ -82,7 +82,14 @@
 
         <section class="balance" aria-label="Счёт">
           <div class="balance__inner">
-            <div class="balance__sum">12 570 880,95 RUB</div>
+            <div class="balance__sum-row">
+              <div class="balance__sum">12 570 880,95 RUB</div>
+              <a class="balance__points" href="#" aria-label="Альфа-баллы">
+                <span class="balance__points-badge">А</span>
+                <b>2 500</b>
+                <span class="balance__points-cap">баллов</span>
+              </a>
+            </div>
 
             <div class="balance__offer">
               <span class="balance__offer-plus"><img src="assets/balance/plus.png" alt="" width="48" height="48"></span>
@@ -118,10 +125,9 @@
 
         <aside class="forecast" aria-label="Дела в месяце" data-month-card>
           <div class="forecast__head">
-            <span class="forecast__title">Дела в декабре</span>
             <button class="forecast__month" data-month-toggle aria-haspopup="listbox" aria-expanded="false">
+              <span class="forecast__title">Дела в <span data-month-label>декабре</span></span>
               <span class="forecast__chev" data-icon="chevron-down"></span>
-              <span class="forecast__chip" data-month-label>декабрь</span>
             </button>
             <div class="forecast__menu" data-month-menu hidden role="listbox"></div>
           </div>
