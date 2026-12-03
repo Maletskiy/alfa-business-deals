@@ -305,13 +305,7 @@ function nextHint(n){
   return map[n.title] || '';
 }
 
-function renderCount(){
-  const el = $('[data-count]');
-  if (!el) return;
-  const n = state.tasks.length;
-  el.textContent = n;
-  el.style.display = n ? '' : 'none';
-}
+function renderCount(){ /* счётчик убран: вкладка без числа, как в макете */ }
 
 function render(){
   renderList();

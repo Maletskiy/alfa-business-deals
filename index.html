@@ -59,7 +59,7 @@
           </span>
         </button>
 
-        <button class="icon-btn" aria-label="Свернуть панель"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button>
+        <button class="icon-btn" aria-label="Выйти"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="m10 8 4 4-4 4"/><path d="M14 12H3"/></svg></button>
       </div>
     </header>
 
@@ -163,19 +163,18 @@
         <div class="deals__bar">
           <div class="tabs" role="tablist" aria-label="Разделы">
             <button class="tab tab--active" role="tab" aria-selected="true" id="deals-title">
-              Дела <span class="tab__count" data-count>7</span>
+              Дела
             </button>
             <button class="tab" role="tab" aria-selected="false">Сводка</button>
             <button class="tab" role="tab" aria-selected="false">Мультибанк</button>
           </div>
 
           <div class="deals__tools">
-            <a class="link" href="all.html">Все дела
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 6 6 6-6 6"/></svg>
-            </a>
-            <button class="ghost-btn" aria-label="Свернуть раздел" title="Свернуть">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 15 6-6 6 6"/></svg>
-            </button>
+            <div class="seg">
+              <button class="seg__btn seg__btn--on" aria-label="Показывать суммы"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.6"/></svg></button>
+              <button class="seg__btn" aria-label="Скрыть суммы"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4l16 16"/><path d="M9.5 6.1A9.9 9.9 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-3.3 4.2"/><path d="M6.4 8A17.6 17.6 0 0 0 2.5 12S6 18.5 12 18.5c1.2 0 2.3-.2 3.3-.6"/></svg></button>
+            </div>
+            <button class="ghost-btn" aria-label="Настройки"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.2M12 18.8V21M4.5 7.5l1.9 1.1M17.6 15.4l1.9 1.1M4.5 16.5l1.9-1.1M17.6 8.6l1.9-1.1"/></svg></button>
           </div>
         </div>
 
@@ -224,7 +223,7 @@
 </div>
 
 <div class="proto-controls" data-proto>
-  <span class="proto-controls__label">Состояние</span>
+  <span class="proto-controls__label">Состояния</span>
   <div class="proto-controls__seg" role="group">
     <button data-state="default" class="is-on">Обычное</button>
     <button data-state="nourgent">Без срочных</button>

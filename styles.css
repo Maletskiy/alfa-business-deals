@@ -85,8 +85,8 @@ h1,h2,h3,h4,p{margin:0}
 }
 
 .nav{
-  background:var(--surface);
-  border-right:1px solid var(--line);
+  background:var(--bg);
+  border-right:0;
   padding:12px 10px 16px;
   display:flex;
   flex-direction:column;
@@ -121,8 +121,8 @@ h1,h2,h3,h4,p{margin:0}
   height:56px;flex:0 0 56px;
   display:flex;align-items:center;justify-content:space-between;
   padding:0 var(--page-pad);
-  background:var(--surface);
-  border-bottom:1px solid var(--line);
+  background:var(--bg);
+  border-bottom:0;
   position:sticky;top:0;z-index:20;
 }
 .brand{display:flex;align-items:center;gap:9px}
@@ -291,14 +291,14 @@ h1,h2,h3,h4,p{margin:0}
    Раздел «Дела»
    ------------------------------------------------------------ */
 .deals{
-  background:var(--surface);
-  border-radius:16px;
-  overflow:hidden;
+  background:transparent;
+  border-radius:0;
+  overflow:visible;
 }
 .deals__bar{
   display:flex;align-items:center;justify-content:space-between;
-  padding:8px 20px 0;
-  min-height:46px;
+  padding:0 0 8px;
+  min-height:52px;
 }
 .tabs{display:flex;align-items:center;gap:4px}
 .tab{
@@ -310,16 +310,23 @@ h1,h2,h3,h4,p{margin:0}
 }
 .tab:hover{color:var(--ink-2)}
 .tab--active{color:var(--ink);font-weight:700}
-.tab--active::after{
-  content:"";position:absolute;left:10px;right:10px;bottom:-1px;height:2px;border-radius:2px;background:var(--ink);
-}
+.tab--active::after{content:none}
 .tab__count{
   min-width:24px;height:24px;padding:0 7px;border-radius:8px;
   background:var(--surface-3);color:var(--ink-2);
   font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;
 }
 .tab--active .tab__count{background:var(--ink);color:#fff}
-.deals__tools{display:flex;align-items:center;gap:6px}
+.deals__tools{display:flex;align-items:center;gap:8px}
+.seg{
+  display:flex;gap:2px;padding:2px;border-radius:12px;background:#E7E9ED;
+}
+.seg__btn{
+  width:28px;height:28px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;
+  color:var(--ink-3);transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease);
+}
+.seg__btn:hover{color:var(--ink)}
+.seg__btn--on{background:var(--surface);color:var(--ink);box-shadow:var(--sh-1)}
 .link{
   display:inline-flex;align-items:center;gap:2px;white-space:nowrap;
   font-size:12.5px;color:var(--ink-2);padding:4px 6px;border-radius:8px;
@@ -333,12 +340,13 @@ h1,h2,h3,h4,p{margin:0}
 .ghost-btn:hover{background:var(--surface-2);color:var(--ink)}
 
 .deals__body{
-  align-items:stretch;
   display:grid;
   grid-template-columns:minmax(0,1fr) 348px;
   gap:16px;
-  padding:6px 20px 20px;
-  align-items:start;
+  padding:20px;
+  align-items:stretch;
+  background:var(--surface);
+  border-radius:16px;
 }
 
 /* Левая колонка: фокус + очередь */
@@ -586,10 +594,10 @@ h1,h2,h3,h4,p{margin:0}
   box-shadow:var(--sh-3);z-index:60;
   font-size:12px;
 }
-.proto-controls__label{color:rgba(255,255,255,.55);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.proto-controls__label{color:rgba(255,255,255,.55);font-size:12px;letter-spacing:.02em}
 .proto-controls__seg{display:flex;gap:2px}
 .proto-controls__seg button{
-  padding:6px 10px;border-radius:9px;font-size:12px;color:rgba(255,255,255,.72);
+  padding:6px 10px;border-radius:9px;font-size:14px;color:rgba(255,255,255,.72);
   transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease);
 }
 .proto-controls__seg button:hover{color:#fff;background:rgba(255,255,255,.08)}
