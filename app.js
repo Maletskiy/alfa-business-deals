@@ -1,13 +1,13 @@
 /* Альфа-Бизнес — прототип раздела «Дела» */
 
 const ico = {
-  sign: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 17.5 15.5 6l2.5 2.5L6.5 20H4v-2.5Z"/><path d="M13.5 8 16 10.5"/></svg>',
-  pay:  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M3 10h18"/></svg>',
-  send: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 4 3 11l7 3 3 7 7-17Z"/><path d="M10 14 20 4"/></svg>',
-  draft:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>',
-  star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 3 2.6 5.6 6.1.8-4.5 4.2 1.2 6L12 16.8 6.6 19.6l1.2-6L3.3 9.4l6.1-.8L12 3Z"/></svg>',
-  arrow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 6 6 6-6 6"/></svg>',
-  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4 10-10"/></svg>'
+  sign:  '<span class="ic" data-icon="doc"></span>',
+  pay:   '<span class="ic" data-icon="card"></span>',
+  send:  '<span class="ic" data-icon="upload"></span>',
+  draft: '<span class="ic" data-icon="doc"></span>',
+  star:  '<span class="ic" data-icon="grid"></span>',
+  arrow: '<span class="ic">›</span>',
+  check: '<span class="ic" data-icon="check"></span>'
 };
 
 const STATES = {
@@ -309,6 +309,7 @@ function renderCount(){ /* счётчик убран: вкладка без чи
 
 function render(){
   renderList();
+  if (window.paintIcons) requestAnimationFrame(window.paintIcons);
   renderProgress(state.focusGrowth && state.tasks.length === 0);
   renderCount();
 }
