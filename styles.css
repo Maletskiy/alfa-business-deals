@@ -920,3 +920,19 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .forecast__menu{opacity:0;transform:translateY(-6px) scale(.98);transition:opacity 180ms var(--ease),transform 180ms var(--ease)}
 .forecast__menu.is-open{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.forecast__chev,.forecast__menu{transition:none}}
+
+/* «Рекомендуем» — по новому макету: светлая карточка, чип, тёмная кнопка */
+.focus--growth{
+  background:linear-gradient(135deg,#F3EFFF 0%,#FAF8FE 52%,#FFFFFF 100%);
+  color:rgba(3,3,6,.88);
+}
+.focus--growth .focus__eyebrow{
+  background:rgba(109,59,239,.12);color:#6D3BEF;
+  font-size:12px;line-height:14px;font-weight:500;height:20px;padding:0 6px;border-radius:6px;
+}
+.focus--growth .focus__title{font-size:18px;line-height:22px;font-weight:700;color:rgba(3,3,6,.88)}
+.focus--growth .focus__sub{font-size:14px;line-height:20px;color:rgba(4,4,19,.55);margin-top:4px}
+.focus--growth .focus__sum{font-size:18px;line-height:22px;font-weight:700;color:#6D3BEF}
+.focus--growth .focus__timer{background:rgba(109,59,239,.1);color:#6D3BEF;font-size:12px;line-height:14px;height:20px;padding:0 8px;border-radius:6px}
+.focus--growth .btn--soft{background:#171A20;color:#fff;height:36px;border-radius:9px;padding:0 20px;font-size:14px;font-weight:500;transition:background var(--t-fast) var(--ease),transform var(--t-fast) var(--ease)}
+.focus--growth .btn--soft:hover{background:#23272F;transform:translateY(-1px)}
