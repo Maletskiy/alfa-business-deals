@@ -1023,3 +1023,7 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .deals__all span{width:16px;height:16px;display:inline-flex;align-items:center;justify-content:center;overflow:visible;flex:0 0 16px}
 .deals__all span svg{width:16px;height:16px;display:block;overflow:visible}
 .deals__all{gap:6px}
+
+/* Логотип из макета */
+.brand__mark{width:40px;height:40px;border-radius:10px;background:none;overflow:hidden;display:inline-flex;flex:0 0 40px}
+.brand__mark img{width:40px;height:40px;display:block;border-radius:10px}
