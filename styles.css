@@ -1069,3 +1069,22 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 /* Иконка в пустом состоянии */
 .empty__ico{background:#ECFDF5;color:#0B7A3E}
 .empty__ico svg{width:24px;height:24px;display:block}
+
+/* Онбординг: контур и градиентная подложка как в макете */
+.progress{
+  position:relative;overflow:hidden;
+  background:none;
+  border:1px solid rgba(3,3,6,.06);
+  border-radius:16px;
+  padding:24px;
+  min-height:398px;
+}
+.progress::before{
+  content:"";position:absolute;left:-52px;top:-40px;width:444px;height:246px;pointer-events:none;
+  background:linear-gradient(140deg,rgba(109,59,239,.14) 0%,rgba(109,59,239,.05) 45%,rgba(109,59,239,0) 72%);
+  border-radius:50%;
+}
+.progress > *{position:relative;z-index:1}
+.progress__steps{height:4px;display:flex;gap:4px}
+.progress .btn--dark{background:rgba(3,3,6,.88);border-radius:12px;height:48px}
+.progress__reward{border-top:1px solid rgba(3,3,6,.08)}
