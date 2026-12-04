@@ -1182,3 +1182,5 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .deals__all{height:16px;font-size:14px;line-height:16px;padding:0;border-radius:0;background:none;color:rgba(3,3,6,.55)}
 .deals__all:hover{background:none;color:rgba(3,3,6,.88)}
 .deals__list{gap:16px}
+
+.table__row:last-of-type{border-bottom:1px solid #E7E8EB}
