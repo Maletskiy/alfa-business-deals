@@ -1080,9 +1080,8 @@ body[data-state="overload"] .focus{margin-bottom:2px}
   min-height:398px;
 }
 .progress::before{
-  content:"";position:absolute;left:-52px;top:-40px;width:444px;height:246px;pointer-events:none;
-  background:linear-gradient(140deg,rgba(109,59,239,.14) 0%,rgba(109,59,239,.05) 45%,rgba(109,59,239,0) 72%);
-  border-radius:50%;
+  content:"";position:absolute;left:0;right:0;bottom:0;height:78%;pointer-events:none;
+  background:linear-gradient(0deg,rgba(109,59,239,.16) 0%,rgba(109,59,239,.07) 42%,rgba(109,59,239,0) 100%);
 }
 .progress > *{position:relative;z-index:1}
 .progress__steps{height:4px;display:flex;gap:4px}

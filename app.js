@@ -221,6 +221,7 @@ function renderProgress(compactNext){
   if (body) body.classList.remove('is-wide');
   const o = state.onboarding;
   const done = o.done === o.total;
+  const hideNext = compactNext || o.done === 0;
   const r = 24, c = 2 * Math.PI * r;
   const dash = c * (o.done / o.total);
   const goal = 3500;
@@ -299,7 +300,7 @@ function renderProgress(compactNext){
       ${Array.from({length:o.total},(_,i)=>`<span class="step ${i < o.done ? 'step--done' : ''}"></span>`).join('')}
     </div>
 
-    ${compactNext ? '' : `<div class="progress__next">
+    ${hideNext ? '' : `<div class="progress__next">
       <span class="progress__next-label">Следующий шаг<span class="progress__points">+${o.next.points}</span></span>
       <span class="progress__next-title">${o.next.title}</span>
       <span class="progress__next-meta">${o.next.min}${nextHint(o.next)}</span>
