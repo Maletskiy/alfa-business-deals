@@ -232,3 +232,37 @@ body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-cont
   background:#EF3124;color:#fff;text-decoration:none;font-size:14px;font-weight:600;
   box-shadow:0 8px 24px rgba(239,49,36,.32);
 }
+
+/* Кнопка «Состояния» слева от красной */
+.m-states-btn{
+  position:absolute;left:16px;bottom:76px;z-index:6;height:44px;padding:0 16px;border:0;border-radius:12px;
+  background:rgba(20,23,28,.92);color:#fff;font-size:14px;font-weight:600;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);
+}
+.m-final-cta{left:auto;right:16px;width:auto;padding:0 18px}
+.m-states{
+  position:absolute;left:0;right:0;bottom:0;z-index:9;background:#fff;
+  border-radius:20px 20px 0 0;padding:8px 16px 24px;display:flex;flex-direction:column;
+  transform:translateY(100%);transition:transform 300ms cubic-bezier(.22,.8,.24,1);
+}
+.m-states.is-open{transform:translateY(0)}
+
+/* Кольцо онбординга со скруглёнными концами */
+.m-ring{background:none}
+
+.m-focus--growth{background:linear-gradient(100deg,#F6F2FF 0%,#FAF8FF 55%,#FFFFFF 100%);color:rgba(3,3,6,.88)}
+.m-focus--growth::before{background:#6D3BEF}
+.m-plate--purple{background:#6D3BEF;color:#fff}
+.m-focus--growth .m-focus__title{color:rgba(3,3,6,.88)}
+.m-focus--growth .m-focus__sub{color:rgba(4,4,19,.55)}
+.m-focus--growth .m-focus__sum{color:#6D3BEF}
+.m-focus--growth .m-btn--light{display:none}
+.m-empty{background:#fff;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.m-empty__title{font-size:16px;line-height:20px;font-weight:600}
+.m-empty__sub{font-size:14px;line-height:20px;color:rgba(4,4,19,.55)}
+.m-empty .m-btn--full{margin-top:8px}
+.m-ring--rich{background:none;position:relative}
+.m-ring--rich svg{width:56px;height:56px;display:block}
+.m-ring--rich::before{display:none}
+.m-ring--rich span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+.m-sheet__item--on{background:rgba(15,25,55,.06);font-weight:600}
