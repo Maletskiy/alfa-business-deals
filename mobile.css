@@ -107,3 +107,23 @@ body.m{background:#14161A;display:flex;align-items:center;justify-content:center
 
 .m-scroll > *{flex:0 0 auto}
 .m-focus,.m-list,.m-onb,.m-balance,.m-quick{flex-shrink:0}
+
+.m-pill{gap:8px;padding:0 14px}
+.m-pill__ic{width:20px;height:20px;display:inline-flex;color:rgba(4,4,19,.55)}
+.m-pill__ic svg{width:100%;height:100%;display:block}
+.m-balance__tiles{display:flex;gap:16px;margin-top:16px}
+.m-tile{display:flex;align-items:center;gap:16px;border:0;background:none;padding:0;text-align:left;flex:1;min-width:0}
+.m-tile__ico{width:48px;height:48px;flex:0 0 48px;border-radius:16px;overflow:hidden;display:inline-flex}
+.m-tile__ico img{width:48px;height:48px;display:block}
+.m-tile__text{display:flex;flex-direction:column;min-width:0}
+.m-tile__text b{font-size:16px;line-height:20px;font-weight:400;color:rgba(3,3,6,.88);white-space:nowrap}
+.m-tile__text span{font-size:14px;line-height:20px;color:rgba(4,4,19,.55);white-space:nowrap}
+.m-points{
+  display:flex;align-items:center;gap:12px;padding:16px;border-radius:16px;text-decoration:none;
+  background:linear-gradient(90deg,#EFE9FF 0%,#F6F2FF 55%,#FBFAFF 100%);
+}
+.m-points__badge{width:40px;height:40px;border-radius:50%;background:#6D3BEF;color:#fff;font-size:16px;line-height:40px;font-weight:700;text-align:center;flex:0 0 40px}
+.m-points__text{display:flex;flex-direction:column}
+.m-points__text b{font-size:18px;line-height:22px;font-weight:700;color:#6D3BEF}
+.m-points__text span{font-size:14px;line-height:18px;color:rgba(4,4,19,.55)}
+.m-points__chev{margin-left:auto;font-size:22px;color:#6D3BEF;line-height:1}

@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Альфа-Бизнес — Дела (мобильная)</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261205r">
-<link rel="stylesheet" href="mobile.css?v=20261205r">
+<link rel="stylesheet" href="styles.css?v=20261205s">
+<link rel="stylesheet" href="mobile.css?v=20261205s">
 </head>
 <body class="m">
 <div class="m-scene"><div class="m-app">
@@ -36,16 +36,25 @@
   <main class="m-scroll">
 
     <div class="m-quick">
-      <button class="m-pill">+ Платёж</button>
-      <button class="m-pill">Счёт</button>
-      <button class="m-pill">Выписка</button>
-      <button class="m-pill m-pill--more" aria-label="Ещё"><span data-icon="dots"></span></button>
+      <button class="m-pill"><span class="m-pill__ic" data-icon="doc"></span>Скачать выписку</button>
+      <button class="m-pill"><span class="m-pill__ic" data-icon="mail"></span>Письмо в банк</button>
+      <button class="m-pill"><span class="m-pill__ic" data-icon="plus"></span>Создать платёж</button>
+      <button class="m-pill m-pill--more">Ещё</button>
     </div>
 
     <section class="m-balance">
-      <span class="m-balance__label">Остаток на счетах</span>
       <div class="m-balance__sum">12 570 880,95 <span>RUB</span></div>
+      <div class="m-balance__tiles">
+        <button class="m-tile"><span class="m-tile__ico"><img src="assets/balance/accounts.png" width="48" height="48" alt=""></span><span class="m-tile__text"><b>Счета</b><span>3 счёта в рублях</span></span></button>
+        <button class="m-tile"><span class="m-tile__ico"><img src="assets/balance/cards.png" width="48" height="48" alt=""></span><span class="m-tile__text"><b>Бизнес-карты</b><span>2 карты</span></span></button>
+      </div>
     </section>
+
+    <a class="m-points" href="#">
+      <span class="m-points__badge">А</span>
+      <span class="m-points__text"><b>1 000 баллов</b><span>Накоплено</span></span>
+      <span class="m-points__chev">›</span>
+    </a>
 
     <div class="m-head-row">
       <h2 class="m-title">Последние дела</h2>
@@ -101,6 +110,6 @@
 
 </div>
 </div>
-<script src="icons.js?v=20261205r"></script>
+<script src="icons.js?v=20261205s"></script>
 </body>
 </html>
