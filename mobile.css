@@ -9,7 +9,8 @@ body.m{margin:0;background:#F2F3F5;font-family:var(--font,-apple-system,BlinkMac
 .m-head{height:52px;display:flex;align-items:center;gap:8px;padding:0 12px;background:#F2F3F5;border-bottom:1px solid #E7E8EB}
 .m-head__back{width:32px;height:32px;border:0;background:none;display:inline-flex;align-items:center;justify-content:center;color:rgba(3,3,6,.88)}
 .m-head__acc{display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;min-width:0}
-.m-head__ava{width:32px;height:32px;border-radius:50%;background:#C8F169;color:#14171C;font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex:0 0 32px}
+.m-head__logo{width:32px;height:32px;flex:0 0 32px;display:inline-flex;border-radius:8px;overflow:hidden}
+.m-head__logo img{width:32px;height:32px;display:block}
 .m-head__text{display:flex;flex-direction:column;text-align:left;min-width:0}
 .m-head__text b{font-size:14px;line-height:18px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .m-head__text span{font-size:12px;line-height:16px;color:rgba(4,4,19,.55)}
