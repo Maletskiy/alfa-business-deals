@@ -1,0 +1,35 @@
+/* Записка о процессе: фиксированная читаемая сетка */
+body.proc{
+  margin:0;background:#F2F3F5;color:rgba(3,3,6,.88);
+  font-family:var(--font,-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif);
+  font-size:18px;line-height:30px;
+}
+.proc__wrap{max-width:720px;margin:0 auto;padding:56px 24px 140px}
+.proc__back{
+  display:inline-flex;align-items:center;height:36px;padding:0 12px;margin-bottom:28px;
+  border-radius:10px;background:#fff;color:rgba(4,4,19,.55);text-decoration:none;font-size:14px;
+  transition:background 200ms cubic-bezier(.22,.8,.24,1),color 200ms cubic-bezier(.22,.8,.24,1);
+}
+.proc__back:hover{background:#fff;color:rgba(3,3,6,.88)}
+.proc__doc h1{font-size:40px;line-height:48px;letter-spacing:-.02em;margin:0 0 12px}
+.proc__doc h2{font-size:26px;line-height:34px;letter-spacing:-.01em;margin:44px 0 12px}
+.proc__doc p{margin:0 0 18px;color:rgba(3,3,6,.82)}
+.proc__doc b,.proc__doc strong{font-weight:700}
+.proc__bar{
+  position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;
+  padding:14px 24px;background:linear-gradient(0deg,#F2F3F5 60%,rgba(242,243,245,0));
+}
+.proc__cta{
+  display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 28px;border-radius:14px;
+  background:#EF3124;color:#fff;text-decoration:none;font-size:17px;font-weight:600;
+  box-shadow:0 10px 30px rgba(239,49,36,.28);
+  transition:background 200ms cubic-bezier(.22,.8,.24,1),transform 200ms cubic-bezier(.22,.8,.24,1);
+}
+.proc__cta:hover{background:#DC2A1E;transform:translateY(-1px)}
+@media (max-width:640px){
+  body.proc{font-size:16px;line-height:26px}
+  .proc__wrap{padding:32px 18px 130px}
+  .proc__doc h1{font-size:28px;line-height:34px}
+  .proc__doc h2{font-size:20px;line-height:28px;margin:32px 0 10px}
+  .proc__cta{width:100%;justify-content:center}
+}
