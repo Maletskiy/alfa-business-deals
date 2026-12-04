@@ -4,94 +4,102 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Альфа-Бизнес — Дела (мобильный)</title>
+<title>Альфа-Бизнес — Дела (мобильная)</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css?v=20261205o">
 <link rel="stylesheet" href="mobile.css?v=20261205o">
 </head>
 <body class="m">
-
 <div class="m-app">
 
   <div class="m-status">
     <span>9:41</span>
-    <span class="m-status__right">
-      <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
-      <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.1-1.2C13.2 1.5 10.7.5 8 .5S2.8 1.5.9 3.4L2 4.6c1.6-1.5 3.7-2.4 6-2.4Z"/><path d="M8 5.5c1.4 0 2.7.5 3.7 1.4l1.1-1.2C11.5 4.5 9.8 3.8 8 3.8s-3.5.7-4.8 1.9l1.1 1.2C5.3 6 6.6 5.5 8 5.5Z"/><circle cx="8" cy="9.4" r="1.5"/></svg>
-      <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x=".5" y=".5" width="21" height="11" rx="3.2" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="16" height="8" rx="2" fill="currentColor"/><path d="M23 4.2v3.6c.8-.3 1.3-1 1.3-1.8s-.5-1.5-1.3-1.8Z" fill="currentColor" opacity=".5"/></svg>
-    </span>
+    <div class="m-status__right">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 10.5a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8Zm0-5.2c1.4 0 2.7.5 3.7 1.4l1.2-1.3A7.2 7.2 0 0 0 8 3.4 7.2 7.2 0 0 0 3.1 5.4l1.2 1.3A5.2 5.2 0 0 1 8 5.3Z"/></svg>
+      <span class="m-bat"><i></i></span>
+    </div>
   </div>
 
-  <header class="m-top">
-    <a class="m-brand" href="#">
-      <svg width="24" height="24" viewBox="0 0 26 26"><rect width="26" height="26" rx="8" fill="#EF3124"/><path d="M8.2 18.4 13 7.6l4.8 10.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.6 15.1h4.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>
-    </a>
-    <button class="m-org">
-      <span class="m-org__avatar">Г</span>
-      <span class="m-org__text">Город Наташино<small>Наб. реки И.Д.</small></span>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+  <header class="m-head">
+    <button class="m-head__back" aria-label="Назад"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M14 6 8 12l6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="m-head__acc">
+      <span class="m-head__ava">Г</span>
+      <span class="m-head__text"><b>Город Нагатино</b><span>Набоков И. Д.</span></span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m7 10 5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
-    <button class="m-bell" aria-label="Уведомления">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 9a6 6 0 1 1 12 0c0 4 1.5 5.5 1.5 5.5h-15S6 13 6 9Z"/><path d="M10 18.5a2 2 0 0 0 4 0"/></svg>
-      <i class="m-bell__dot"></i>
-    </button>
+    <div class="m-head__btns">
+      <button class="m-head__ico" aria-label="Уведомления"><span data-icon="bell"></span></button>
+      <button class="m-head__ico" aria-label="Ещё"><span data-icon="dots"></span></button>
+    </div>
   </header>
 
   <main class="m-scroll">
 
     <section class="m-balance">
       <span class="m-balance__label">Остаток на счетах</span>
-      <span class="m-balance__sum">12 570 880,95 <b>RUB</b></span>
-      <div class="m-balance__row">
+      <div class="m-balance__sum">12 570 880,95 <span>RUB</span></div>
+      <div class="m-balance__pills">
         <button class="m-pill">+ Платёж</button>
         <button class="m-pill">Счёт</button>
         <button class="m-pill">Выписка</button>
+        <button class="m-pill m-pill--more" aria-label="Ещё"><span data-icon="dots"></span></button>
       </div>
     </section>
 
-    <section class="m-deals">
-      <div class="m-deals__head">
-        <h2 class="m-deals__title">Дела <span class="m-deals__count" data-count>7</span></h2>
-        <a class="m-deals__all" href="all.html">Все</a>
+    <div class="m-head-row">
+      <h2 class="m-title">Последние дела</h2>
+      <a class="m-link" href="all.html">Показать все<span>→</span></a>
+    </div>
+
+    <article class="m-focus">
+      <div class="m-focus__top">
+        <span class="m-plate">Срочно · до 16:00</span>
+        <span class="m-left">Остался 1 ч 14 мин</span>
       </div>
-      <div class="m-deals__body" data-body></div>
+      <h3 class="m-focus__title">Подписать платёж №1247</h3>
+      <p class="m-focus__sub">ООО «Стройбаза» · счёт 40702···1417</p>
+      <div class="m-focus__sum">1 240 000 ₽</div>
+      <div class="m-focus__actions">
+        <button class="m-btn m-btn--light">Подписать</button>
+        <button class="m-btn m-btn--dark">Отложить</button>
+      </div>
+    </article>
+
+    <ul class="m-list">
+      <li class="m-row"><span class="m-row__ico" data-icon="doc"></span><span class="m-row__main"><b>Оплатить счёт №89</b><span>ООО «Прайд» · срок сегодня</span></span><span class="m-row__sum">45 000 ₽</span></li>
+      <li class="m-row"><span class="m-row__ico" data-icon="upload"></span><span class="m-row__main"><b>Отправить платёж в ФНС</b><span>УСН за 3 квартал · 28 ноября</span></span><span class="m-row__sum">78 400 ₽</span></li>
+      <li class="m-row"><span class="m-row__ico" data-icon="doc"></span><span class="m-row__main"><b>Черновик: аренда офиса</b><span>ООО «Сити-Плаза» · не отправлен</span></span><span class="m-row__sum">120 000 ₽</span></li>
+      <li class="m-row"><span class="m-row__ico" data-icon="card"></span><span class="m-row__main"><b>Подписать платёж №1248</b><span>ООО «Разрушайбаза» · счёт 40702···1417</span></span><span class="m-row__sum">78 400 ₽</span></li>
+      <li class="m-row"><span class="m-row__ico" data-icon="doc"></span><span class="m-row__main"><b>Черновик: аренда офиса</b><span>ООО «Сити-Плаза» · не отправлен</span></span><span class="m-row__sum">120 000 ₽</span></li>
+    </ul>
+
+    <section class="m-onb">
+      <div class="m-onb__head"><b>Онбординг</b><a class="m-onb__all" href="#">Все задания</a></div>
+      <div class="m-onb__top">
+        <div class="m-ring"><span>2/7</span></div>
+        <div class="m-onb__facts"><b>Выполнено 2 из 7</b><span>1 000 баллов · осталось 5 шагов</span></div>
+      </div>
+      <div class="m-steps"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="m-onb__next">
+        <span class="m-onb__label">Следующий шаг</span>
+        <span class="m-onb__points">+500 <i>А</i></span>
+      </div>
+      <h3 class="m-onb__title">Защитите бизнес от блокировок</h3>
+      <button class="m-btn m-btn--full">Выполнить за 1 минуту</button>
+      <div class="m-reward"><span>До награды</span><b>2 500 баллов</b><div class="m-bar"><i></i></div><small>Месяц «Бухгалтерии» за 3 500 баллов</small></div>
     </section>
 
-    <section class="m-feed">
-      <h2 class="m-feed__title">Лента</h2>
-      <ul class="m-ops">
-        <li class="m-op"><span class="m-op__ico m-op__ico--in">↓</span><span class="m-op__main"><b>Поступление</b><small>ООО «Темп» · 4471</small></span><span class="m-op__sum m-op__sum--in">+ 340 000 ₽</span></li>
-        <li class="m-op"><span class="m-op__ico">↑</span><span class="m-op__main"><b>Оплата счёта</b><small>ООО «Прайд» · 89</small></span><span class="m-op__sum">− 45 000 ₽</span></li>
-        <li class="m-op"><span class="m-op__ico">↑</span><span class="m-op__main"><b>Комиссия</b><small>Тариф «Простой»</small></span><span class="m-op__sum">− 1 290 ₽</span></li>
-      </ul>
-    </section>
-
-    <div class="m-spacer"></div>
   </main>
 
-  <nav class="m-tabs">
-    <a class="m-tab m-tab--on" href="#">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 11.5 12 4.5l8 7V20H4z"/></svg>
-      Главная
-    </a>
-    <a class="m-tab" href="#">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M3 10h18"/></svg>
-      Платежи
-    </a>
-    <a class="m-tab" href="all.html">
-      <span class="m-tab__badge">7</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.5l2.4 2.4 4.6-5"/></svg>
-      Дела
-    </a>
-    <a class="m-tab" href="#">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg>
-      Профиль
-    </a>
+  <nav class="m-tabs" aria-label="Разделы">
+    <a class="m-tab" href="index.html"><span class="m-tab__ic" data-icon="feed"></span>Главная</a>
+    <a class="m-tab" href="#"><span class="m-tab__ic" data-icon="upload"></span>Платежи</a>
+    <a class="m-tab m-tab--on" href="mobile.html" aria-current="page"><span class="m-tab__ic" data-icon="clock"></span>Дела</a>
+    <a class="m-tab" href="#"><span class="m-tab__ic" data-icon="users"></span>Профиль</a>
   </nav>
 
 </div>
-
 <script src="icons.js?v=20261205o"></script>
-<script src="mobile.js?v=20261205o"></script>
 </body>
 </html>
