@@ -192,3 +192,11 @@ body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-cont
 .m-balance{border-radius:16px}
 .m-points{margin-top:-12px;padding-top:22px;border-radius:16px}
 .m-quick .m-pill--more{padding:0 16px;min-width:0;font-size:14px}
+
+/* Баллы выезжают из-под карточки баланса, скругления остаются */
+.m-balance{position:relative;z-index:2;border-radius:16px;margin-bottom:0}
+.m-points{
+  position:relative;z-index:1;
+  margin-top:-20px;padding:28px 16px 16px;border-radius:16px;
+  background:linear-gradient(90deg,#EFE9FF 0%,#F6F2FF 60%,#FBFAFF 100%);
+}
