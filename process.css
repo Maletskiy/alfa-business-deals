@@ -41,3 +41,9 @@ body.proc{
 .proc__sticker{margin:28px 0 32px;display:flex;justify-content:center}
 .proc__sticker img{width:352px;max-width:100%;height:auto;display:block;transform:rotate(-1.2deg);filter:drop-shadow(0 14px 28px rgba(16,24,40,.16))}
 @media (max-width:640px){.proc__sticker img{width:100%}}
+
+/* Скрины компонентов — в натуральную величину */
+.proc__shot--component,.proc__shot--mobile{display:flex;flex-direction:column;align-items:center}
+.proc__shot--component img{width:340px;max-width:100%}
+.proc__shot--mobile img{width:390px;max-width:100%}
+.proc__shot--component figcaption,.proc__shot--mobile figcaption{width:100%;max-width:520px;text-align:left}
