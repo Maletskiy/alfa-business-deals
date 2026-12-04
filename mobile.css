@@ -217,3 +217,5 @@ body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-cont
 .m-points{margin-top:calc(84px - var(--balH, 269px));padding-top:calc(var(--balH, 269px) - 84px)}
 
 .m-points{background:#F2F0FF;border-radius:0 0 16px 16px}
+
+.m-points__badge{width:24px;height:24px;line-height:24px;font-size:11px;flex:0 0 24px}
