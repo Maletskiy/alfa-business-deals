@@ -1027,3 +1027,16 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 /* Логотип из макета */
 .brand__mark{width:40px;height:40px;border-radius:10px;background:none;overflow:hidden;display:inline-flex;flex:0 0 40px}
 .brand__mark img{width:40px;height:40px;display:block;border-radius:10px}
+
+/* Рекомендуемый баннер — точные размеры из макета */
+.focus--growth{height:132px;padding:16px;border-radius:12px;align-items:center;gap:16px}
+.focus--growth .focus__main{gap:8px}
+.focus--growth .focus__timer-line{font-size:12px;line-height:14px;font-weight:500;color:#6D3BEF;height:20px}
+.focus--growth .focus__dot{width:20px;height:20px;border-radius:6px;background:rgba(109,59,239,.14)}
+.focus--growth .focus__dot::after{inset:6px;background:#6D3BEF}
+.focus--growth .focus__title{font-size:18px;line-height:22px;font-weight:700;color:rgba(3,3,6,.88)}
+.focus--growth .focus__sub{font-size:12px;line-height:16px;color:rgba(4,4,19,.55)}
+.focus--growth .focus__sum{font-size:18px;line-height:22px;font-weight:700;color:#6D3BEF}
+.focus--growth .focus__actions{gap:12px}
+.focus--growth .btn--soft{background:#171A20;color:#fff;border-radius:9px;height:36px;padding:0 20px}
+.focus--growth .btn--ghost{background:#20242C;color:#DDE1E7;border:0;border-radius:9px;height:36px;padding:0 12px}

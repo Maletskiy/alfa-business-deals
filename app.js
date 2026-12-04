@@ -151,7 +151,7 @@ function renderFocus(t){
     </div>
     <div class="focus__actions">
       <button class="btn ${growth ? 'btn--soft' : 'btn--primary'}" data-act="${t.action}">${t.action}</button>
-      ${growth ? '' : '<button class="btn btn--ghost" data-snooze>Отложить</button>'}
+      <button class="btn btn--ghost" data-snooze>Отложить</button>
     </div>
   </article>`;
 }
