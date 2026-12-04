@@ -1333,3 +1333,10 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 
 /* Рекомендуем: «+500 баллов» на одном уровне с заголовком */
 .focus--growth .focus__right{padding-top:28px}
+
+/* Тёмный баннер: таймер по плашке, сумма по заголовку того же размера */
+.focus__left-time{display:inline-flex;align-items:center;height:20px}
+.focus__right{gap:8px}
+.focus .focus__sum{font-size:18px;line-height:22px;font-weight:700}
+.focus--dark .focus__sum{color:#fff}
+.focus__row{align-items:flex-start}
