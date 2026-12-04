@@ -87,7 +87,7 @@ h1,h2,h3,h4,p{margin:0}
 .nav{
   background:var(--bg);
   border-right:0;
-  padding:0 8px;
+  padding:0 8px 0 16px;
   display:flex;
   flex-direction:column;
   gap:0;
