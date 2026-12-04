@@ -54,3 +54,11 @@
 @media (max-width:1200px){
   .page--all .table__head,.page--all .row__cells{grid-template-columns:48px minmax(0,1fr) 100px 120px 150px 110px 130px}
 }
+
+/* Шапка таблицы «Все дела» — чистая, без шевронов и разделителей */
+.page--all .table__head .th__chev{display:none}
+.page--all .table__head .cell::after{display:none}
+.page--all .table__head .cell{justify-content:flex-start;align-items:center;padding:0 12px;height:56px}
+.page--all .table__head{height:56px;align-items:center}
+.page--all .table__head .cell--check{padding-left:18px;justify-content:flex-start}
+.page--all .table__head .cell--sum{justify-content:flex-start}
