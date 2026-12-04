@@ -1058,3 +1058,14 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .deals__all-ic{width:16px;height:16px;display:block;color:rgba(4,4,19,.55);transition:transform var(--t-fast) var(--ease)}
 .deals__all:hover .deals__all-ic{color:rgba(3,3,6,.88);transform:translateX(2px)}
 .deals__all span{display:none}
+
+/* Баннеры: цветной контур слева */
+.focus{position:relative;overflow:hidden}
+.focus::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:12px 0 0 12px;background:#EF3124}
+.focus--growth::before{background:#6D3BEF}
+.focus--dark{background:linear-gradient(112deg,#101216 0%,#1A1013 46%,#7A1B14 100%)}
+.focus--growth{background:linear-gradient(112deg,#F6F2FF 0%,#FAF8FF 55%,#FFFFFF 100%)}
+
+/* Иконка в пустом состоянии */
+.empty__ico{background:#ECFDF5;color:#0B7A3E}
+.empty__ico svg{width:24px;height:24px;display:block}
