@@ -135,3 +135,21 @@ body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-cont
   transform:scale(var(--k,1));transform-origin:center center;
   margin:0;
 }
+
+/* Кнопки действий — белые, как в макете */
+.m-quick .m-pill{background:#fff;border-radius:12px;height:44px;padding:0 16px;font-size:15px;color:rgba(3,3,6,.88)}
+.m-quick .m-pill--more{background:rgba(15,25,55,.06);font-size:15px}
+.m-quick{gap:12px}
+
+/* Плитки — в одну колонку */
+.m-balance__tiles{flex-direction:column;gap:16px;margin-top:20px}
+.m-tile{width:100%}
+
+/* Плашка баллов — вплотную под карточкой баланса и уже её */
+.m-points{
+  margin-top:-16px;padding:14px 16px;border-radius:0 0 16px 16px;
+  background:linear-gradient(90deg,#EFE9FF 0%,#F6F2FF 60%,#FBFAFF 100%);
+}
+.m-points__badge{width:36px;height:36px;font-size:15px;line-height:36px;flex:0 0 36px}
+.m-points__text b{font-size:17px;line-height:22px}
+.m-balance{border-radius:16px 16px 0 0}
