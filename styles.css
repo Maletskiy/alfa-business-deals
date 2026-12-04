@@ -1108,3 +1108,38 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .focus--growth .btn--soft{height:36px;border-radius:9px;background:rgba(3,3,6,.88);color:#fff;padding:0 20px;font-size:14px;font-weight:500}
 
 .progress__points-badge{width:20px;height:20px;border-radius:50%;background:#6D3BEF;color:#fff;font-size:11px;line-height:20px;font-weight:700;font-style:normal;text-align:center;display:inline-block;margin-left:6px}
+
+/* Онбординг — все значения из узла Card / Онбординг 340×398 */
+.progress{width:340px;min-height:398px;padding:24px;gap:16px;border-radius:16px;border:1px solid rgba(3,3,6,.06);background:none}
+.progress__head{height:20px;display:flex;align-items:center;justify-content:space-between}
+.progress__title{font-size:14px;line-height:20px;font-weight:700;color:rgba(3,3,6,.88)}
+.progress__all{font-size:12px;line-height:16px;color:rgba(4,4,19,.55);transition:color var(--t-fast) var(--ease)}
+.progress__all:hover{color:rgba(3,3,6,.88)}
+.progress__top{height:56px;gap:12px}
+.ring{width:56px;height:56px;flex:0 0 56px}
+.ring__num{font-size:20px;line-height:24px;font-weight:700;color:rgba(3,3,6,.88)}
+.progress__facts{gap:0}
+.progress__count{font-size:14px;line-height:18px;font-weight:500;color:rgba(3,3,6,.88)}
+.progress__hint{font-size:12px;line-height:16px;color:rgba(4,4,19,.55)}
+.progress__steps{height:4px;gap:4px}
+.step{background:#E3E6EC;border-radius:2px}
+.step--done{background:#030306}
+.progress__next{height:72px;gap:4px;padding-top:0;border-top:0}
+.progress__next-label{font-size:14px;line-height:20px;font-weight:500;color:#6D3BEF}
+.progress__next-title{font-size:18px;line-height:22px;font-weight:700;color:rgba(3,3,6,.88)}
+.progress .btn--dark{height:48px;border-radius:12px;background:rgba(3,3,6,.88);color:#fff;font-size:14px;line-height:20px;font-weight:500}
+.progress__reward{border-top:0;padding-top:0;gap:6px}
+.progress__reward-head{font-size:12px;line-height:16px;color:rgba(4,4,19,.55)}
+.progress__reward-head b{font-size:14px;line-height:16px;font-weight:700;color:rgba(3,3,6,.88)}
+.bar{height:5px;border-radius:99px;background:#E7E8EB}
+.bar i{background:#6D3BEF}
+.progress__reward-note{font-size:12px;line-height:16px;color:rgba(4,4,19,.55)}
+.progress__divider{height:1px;background:rgba(3,3,6,.08)}
+
+/* Онбординг: фон от фиолетового к белому, белый контур 3px */
+.progress{
+  background:linear-gradient(0deg,#E9E2FF 0%,#F3EFFF 34%,#FBFAFF 62%,#FFFFFF 88%);
+  border:3px solid #fff;
+  border-radius:16px;
+}
+.progress::before{display:none}

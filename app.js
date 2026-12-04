@@ -307,6 +307,8 @@ function renderProgress(compactNext){
     </div>
     <button class="btn btn--dark btn--wide" data-next>Выполнить за 1 минуту</button>`}
 
+    <div class="progress__divider"></div>
+
     <div class="progress__reward">
       <div class="progress__reward-head">
         <span>До награды</span>
