@@ -124,7 +124,7 @@ const STATES = {
   }
 };
 
-const VISIBLE_QUEUE = 5;
+const VISIBLE_QUEUE = 99;
 
 const $  = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -208,10 +208,7 @@ function renderList(){
         <span>Здесь появятся ваши платежи, счёта и поручения</span>
         <a class="link" href="#">Создать платёж ${ico.arrow}</a>
       </div>`}
-    ${hidden > 0 ? `<a class="queue__more" href="all.html">
-        <span>Ещё ${hidden} ${plural(hidden)}</span>
-        <span class="link">Показать все ${ico.arrow}</span>
-      </a>` : ''}`;
+    `;
 }
 
 function plural(n){

@@ -977,3 +977,16 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .balance__points--zero .balance__points-chev{color:rgba(4,4,19,.38)}
 
 .progress[hidden]{display:none!important}
+
+/* Шапка карточки дел */
+.deals__head{display:flex;align-items:center;justify-content:space-between;gap:16px;height:28px}
+.deals__title{font-size:18px;line-height:22px;font-weight:700;color:rgba(3,3,6,.88);margin:0}
+.deals__all{
+  display:inline-flex;align-items:center;gap:4px;height:28px;padding:0 10px;border-radius:8px;
+  font-size:14px;line-height:20px;color:rgba(4,4,19,.55);
+  transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease);
+}
+.deals__all:hover{background:rgba(15,25,55,.06);color:rgba(3,3,6,.88)}
+.deals__all span{width:16px;height:16px;display:inline-flex}
+.deals__all span svg{width:100%;height:100%;display:block}
+.deals__card .priority{margin-top:-4px}
