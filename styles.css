@@ -177,7 +177,8 @@ h1,h2,h3,h4,p{margin:0}
 .chip:hover{border-color:#DCDEE4;box-shadow:var(--sh-1)}
 .chip:active{transform:translateY(1px)}
 .chip__ico{width:20px;height:20px;color:rgba(3,3,6,.88)}
-.chip--more{color:var(--ink-2)}
+.chip--more{background:rgba(15,25,55,.06);border-color:transparent;color:rgba(4,4,19,.55)}
+.chip--more:hover{background:rgba(15,25,55,.1);border-color:transparent;box-shadow:none;color:rgba(3,3,6,.88)}
 
 /* Верхний ряд: счёт, календарь, предложения */
 .hero{
