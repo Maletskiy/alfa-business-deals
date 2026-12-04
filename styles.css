@@ -1143,3 +1143,23 @@ body[data-state="overload"] .focus{margin-bottom:2px}
   border-radius:16px;
 }
 .progress::before{display:none}
+
+/* Адаптив: на 1200 элементы больше не наезжают */
+@media (max-width:1400px){
+  .hero{height:auto}
+  .offers{grid-template-rows:none}
+  .offer{min-height:120px}
+  .focus{height:auto;min-height:132px;flex-wrap:wrap;row-gap:12px}
+  .focus__main{flex:1 1 320px}
+  .focus__actions{margin-left:auto;flex-wrap:wrap}
+  .deals__body{grid-template-columns:minmax(0,1fr) 320px;gap:20px}
+  .deals__card{padding:20px}
+  .progress{width:100%;min-height:0}
+}
+@media (max-width:1180px){
+  .deals__body{grid-template-columns:minmax(0,1fr)}
+  .progress{width:320px;margin:0 auto}
+  .feed__toolbar{flex-wrap:wrap}
+  .period{flex:1 1 100%}
+  .feed__search{flex:1 1 100%}
+}
