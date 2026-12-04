@@ -35,3 +35,22 @@
 .badge--urgent{background:#FDE4E1;color:#C0261B}
 .badge--grey{background:#EFF0F2;color:rgba(4,4,19,.55)}
 .badge--amber{background:#FFF1DE;color:#B54708}
+
+/* «Все дела»: адаптивная таблица и кнопки действий в строке */
+.pagehead__ic{width:16px;height:16px;display:block;color:currentColor}
+.page--all .table__head,.page--all .row__cells{
+  grid-template-columns:52px minmax(0,1fr) 110px 130px 170px 120px 150px;
+}
+.page--all .cell--num,.page--all .cell--status,.page--all .cell--sum,.page--all .cell--date{padding:0 12px}
+.row-act{
+  height:32px;padding:0 14px;border-radius:8px;border:0;cursor:pointer;
+  background:rgba(15,25,55,.06);color:rgba(3,3,6,.88);font-size:13px;font-weight:500;
+  opacity:0;transform:translateX(4px);
+  transition:opacity 200ms cubic-bezier(.22,.8,.24,1),transform 200ms cubic-bezier(.22,.8,.24,1),background 200ms cubic-bezier(.22,.8,.24,1);
+}
+.table__row:hover .row-act{opacity:1;transform:none}
+.row-act:hover{background:#EF3124;color:#fff}
+.cell--act{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-right:16px}
+@media (max-width:1200px){
+  .page--all .table__head,.page--all .row__cells{grid-template-columns:48px minmax(0,1fr) 100px 120px 150px 110px 130px}
+}

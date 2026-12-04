@@ -29,6 +29,21 @@
 
   if (search) search.addEventListener('input', apply);
 
+  var ACT = { pay: 'Оплатить', send: 'Отправить', sign: 'Подписать', draft: 'Открыть', urgent: 'Подписать' };
+  document.querySelectorAll('.table__row[data-kind]').forEach(function (row) {
+    var cell = row.querySelector('.cell--menu');
+    if (!cell) return;
+    var label = ACT[row.getAttribute('data-kind')];
+    if (!label) return;
+    var btn = document.createElement('button');
+    btn.className = 'row-act';
+    btn.textContent = label;
+    var wrap = document.createElement('span');
+    wrap.className = 'cell cell--act';
+    wrap.appendChild(btn);
+    cell.replaceWith(wrap);
+  });
+
   document.querySelectorAll('.table__row').forEach(function (row) {
     var box = row.querySelector('.checkbox');
     if (!box) return;
