@@ -141,13 +141,20 @@ function fmtTask(t){
 
 function renderFocus(t){
   const growth = t.kind === 'growth';
+  const plate = `<span class="focus__plate">${growth ? 'Рекомендуем' : 'Срочно'}${t.due ? ' · ' + t.due : ''}</span>`;
+  const timer = (!growth && t.left) ? `<span class="focus__left-time">${t.left}</span>` : '';
   return `
   <article class="focus ${growth ? 'focus--growth' : 'focus--dark'}" data-task="${t.id}">
-    <div class="focus__main">
-      ${(growth || t.urgent || t.due) ? `<span class="focus__timer-line"><span class="focus__plate">${growth ? 'Рекомендуем' : 'Срочно'}${t.due ? ' · ' + t.due : ''}</span>${(!growth && t.left) ? `<span class="focus__left-time">${t.left}</span>` : ''}</span>` : ''}
-      <span class="focus__title">${t.title}</span>
-      <span class="focus__sub">${growth ? t.counterparty : [t.counterparty, t.note].filter(Boolean).join('<span class="sep"></span>')}</span>
-      <span class="focus__sum ${growth ? 'focus__sum--points' : ''}">${t.sum}</span>
+    <div class="focus__row">
+      <div class="focus__main">
+        <span class="focus__timer-line">${plate}</span>
+        <span class="focus__title">${t.title}</span>
+        <span class="focus__sub">${growth ? t.counterparty : [t.counterparty, t.note].filter(Boolean).join('<span class="sep"></span>')}</span>
+      </div>
+      <div class="focus__right">
+        ${timer}
+        <span class="focus__sum ${growth ? 'focus__sum--points' : ''}">${t.sum}</span>
+      </div>
     </div>
     <div class="focus__actions">
       <button class="btn ${growth ? 'btn--soft' : 'btn--primary'}" data-act="${t.action}">${t.action}</button>

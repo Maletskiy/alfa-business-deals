@@ -1243,3 +1243,11 @@ body[data-state="overload"] .focus{margin-bottom:2px}
   .hero{grid-template-columns:minmax(0,1fr)}
   .offers{grid-template-columns:1fr}
 }
+
+/* Баннеры: сумма и таймер справа на уровне заголовка, кнопки внизу слева */
+.focus{flex-direction:column;align-items:stretch;justify-content:space-between;gap:12px;height:auto;min-height:154px}
+.focus__row{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;width:100%}
+.focus__main{flex:1 1 auto;min-width:0;align-items:flex-start}
+.focus__right{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex:0 0 auto;margin-left:auto}
+.focus__actions{margin-left:0;justify-content:flex-start;width:100%}
+.focus__actions .btn{flex:0 0 auto}
