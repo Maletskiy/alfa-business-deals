@@ -1294,3 +1294,26 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .progress .progress__divider{margin-top:auto}
 .progress .progress__reward{margin-top:0}
 .progress__next{margin-bottom:0}
+
+/* Лента: таблица адаптируется по ширине */
+.table__head,.row__cells{
+  grid-template-columns:52px minmax(0,1fr) 96px 124px 160px 108px 48px;
+  width:100%;
+}
+.table{overflow:hidden}
+.table__head .cell,.row__cells .cell{min-width:0}
+.cell--name{overflow:hidden}
+.op-text b,.op-text span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cell--sum{white-space:nowrap}
+@media (max-width:1300px){
+  .table__head,.row__cells{grid-template-columns:48px minmax(0,1fr) 80px 104px 140px 92px 40px}
+}
+@media (max-width:1100px){
+  .table__head .cell--num,.row__cells .cell--num{display:none}
+  .table__head,.row__cells{grid-template-columns:44px minmax(0,1fr) 104px 140px 92px 36px}
+  .table__head .cell--num{display:none}
+}
+@media (max-width:900px){
+  .table__head .cell--date,.row__cells .cell--date{display:none}
+  .table__head,.row__cells{grid-template-columns:44px minmax(0,1fr) 104px 132px 36px}
+}
