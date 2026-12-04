@@ -127,3 +127,11 @@ body.m{background:#14161A;display:flex;align-items:center;justify-content:center
 .m-points__text b{font-size:18px;line-height:22px;font-weight:700;color:#6D3BEF}
 .m-points__text span{font-size:14px;line-height:18px;color:rgba(4,4,19,.55)}
 .m-points__chev{margin-left:auto;font-size:22px;color:#6D3BEF;line-height:1}
+
+/* Телефон всегда целиком в экране */
+body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.m-scene{display:flex;align-items:center;justify-content:center;height:100%}
+.m-app{
+  transform:scale(var(--k,1));transform-origin:center center;
+  margin:0;
+}

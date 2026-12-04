@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Альфа-Бизнес — Дела (мобильная)</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261205s">
-<link rel="stylesheet" href="mobile.css?v=20261205s">
+<link rel="stylesheet" href="styles.css?v=20261205t">
+<link rel="stylesheet" href="mobile.css?v=20261205t">
 </head>
 <body class="m">
 <div class="m-scene"><div class="m-app">
@@ -110,6 +110,17 @@
 
 </div>
 </div>
-<script src="icons.js?v=20261205s"></script>
+<script src="icons.js?v=20261205t"></script>
+<script>
+(function(){
+  var app = document.querySelector('.m-app');
+  function fit(){
+    var pad = 40;
+    var k = Math.min(1, (window.innerHeight - pad) / 844, (window.innerWidth - pad) / 390);
+    app.style.setProperty('--k', k.toFixed(3));
+  }
+  fit(); window.addEventListener('resize', fit);
+})();
+</script>
 </body>
 </html>
