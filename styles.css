@@ -1014,3 +1014,7 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .focus__actions{margin-left:auto;flex:0 0 auto;display:flex;align-items:center;gap:12px}
 .focus__title,.focus__sub,.focus__sum,.focus__timer-line{max-width:100%}
 .focus{flex-direction:row}
+
+/* Активная вкладка панели состояний держится всегда */
+.proto-controls__seg button[aria-pressed="true"],
+.proto-controls__seg button.is-on{background:#fff;color:#14171C;font-weight:600}

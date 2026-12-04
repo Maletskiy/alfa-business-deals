@@ -330,6 +330,7 @@ function nextHint(n){
 function renderCount(){ /* счётчик убран: вкладка без числа, как в макете */ }
 
 function render(){
+  syncStateTabs();
   renderList();
   if (window.paintIcons) requestAnimationFrame(window.paintIcons);
   renderProgress(state.focusGrowth && state.tasks.length === 0);
@@ -419,15 +420,29 @@ document.addEventListener('click', (e) => {
   if (st){
     current = st.dataset.state;
     state = structuredClone(STATES[current]);
-    $$('[data-state]').forEach(b => b.classList.toggle('is-on', b === st));
+    $$('[data-state]').forEach(b => {
+      const on = b === st;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
     document.body.dataset.state = current;
     render();
     return;
   }
 });
 
+function syncStateTabs(){
+  $$('[data-state]').forEach(b => {
+    const on = b.dataset.state === current;
+    b.classList.toggle('is-on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+
 state = structuredClone(STATES.default);
+current = 'default';
 document.body.dataset.state = 'default';
+syncStateTabs();
 render();
 
 /* Состояние виджета «Впереди»: нехватка денег к дате */
