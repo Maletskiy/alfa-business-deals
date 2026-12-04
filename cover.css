@@ -68,3 +68,5 @@ body.cover::before{
 
 /* Тег — первый блок в колонке контента, по центру */
 .promo__tag{position:static;transform:none;margin:0 0 26px;color:#FF6A5C;background:rgba(239,49,36,.16);align-self:center}
+
+.promo__tag{margin-bottom:44px}
