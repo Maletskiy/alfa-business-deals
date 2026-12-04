@@ -1093,3 +1093,8 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .focus--dark{background:linear-gradient(100deg,#131519 0%,#1A1D21 52%,#3D4147 100%)}
 .focus::before{width:2px;border-radius:0;background:#EF3124}
 .focus--growth::before{background:#6D3BEF}
+
+/* Контур баннера: 3px, повторяет скругление карточки */
+.focus{overflow:hidden}
+.focus::before{width:3px;border-radius:12px 0 0 12px;background:#EF3124}
+.focus--growth::before{background:#6D3BEF}
