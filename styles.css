@@ -1211,3 +1211,13 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 }
 .proto-mobile-cta:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(16,24,40,.22)}
 @media (max-width:900px){.proto-mobile-cta{right:16px;bottom:80px;padding:0 14px}}
+
+/* Панель состояний по центру, кнопка мобилки справа — не пересекаются */
+.proto-controls{left:50%;right:auto;transform:translateX(-50%);bottom:18px}
+.proto-mobile-cta{
+  height:46px;bottom:18px;right:24px;border-radius:14px;
+  background:#EF3124;color:#fff;font-size:14px;font-weight:600;
+  box-shadow:0 12px 30px rgba(239,49,36,.34);
+}
+.proto-mobile-cta:hover{background:#DC2A1E;transform:translateY(-1px);box-shadow:0 16px 36px rgba(239,49,36,.42)}
+@media (max-width:900px){.proto-mobile-cta{right:16px;bottom:84px;height:44px}}
