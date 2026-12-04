@@ -166,7 +166,7 @@ h1,h2,h3,h4,p{margin:0}
   margin-left:auto;
   margin-right:auto;
 }
-.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;height:48px;margin-bottom:24px}
+.actions{display:flex;align-items:center;gap:8px 8px;flex-wrap:wrap;min-height:48px;margin-bottom:24px}
 .chip{
   height:48px;padding:0 22px;border-radius:12px;
   background:var(--surface);border:1px solid var(--line);
