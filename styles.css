@@ -1321,3 +1321,12 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 /* Онбординг 0/7: шаг и кнопка на месте, награда — внизу */
 .progress .progress__next{margin-top:0}
 .progress .btn--dark{width:100%}
+
+/* «Здесь появятся платежи» — строка с кнопкой */
+.queue-empty{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  min-height:72px;padding:16px;border:1px dashed #E1E3E8;border-radius:12px;
+  background:#FAFBFC;
+}
+.queue-empty__text{font-size:14px;line-height:20px;color:rgba(4,4,19,.55);max-width:60ch}
+.queue-empty .btn--outline{flex:0 0 auto;height:36px}
