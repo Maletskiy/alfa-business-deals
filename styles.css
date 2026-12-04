@@ -1018,3 +1018,8 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 /* Активная вкладка панели состояний держится всегда */
 .proto-controls__seg button[aria-pressed="true"],
 .proto-controls__seg button.is-on{background:#fff;color:#14171C;font-weight:600}
+
+/* «Показать все» — стрелка не должна обрезаться фреймом */
+.deals__all span{width:16px;height:16px;display:inline-flex;align-items:center;justify-content:center;overflow:visible;flex:0 0 16px}
+.deals__all span svg{width:16px;height:16px;display:block;overflow:visible}
+.deals__all{gap:6px}
