@@ -1317,3 +1317,7 @@ body[data-state="overload"] .focus{margin-bottom:2px}
   .table__head .cell--date,.row__cells .cell--date{display:none}
   .table__head,.row__cells{grid-template-columns:44px minmax(0,1fr) 104px 132px 36px}
 }
+
+/* Онбординг 0/7: шаг и кнопка на месте, награда — внизу */
+.progress .progress__next{margin-top:0}
+.progress .btn--dark{width:100%}

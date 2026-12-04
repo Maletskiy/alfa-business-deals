@@ -356,7 +356,7 @@ function render(){
   syncStateTabs();
   renderList();
   if (window.paintIcons) requestAnimationFrame(window.paintIcons);
-  renderProgress(state.focusGrowth && state.tasks.length === 0);
+  renderProgress(state.onboarding.done === state.onboarding.total);
   renderCount();
 }
 
