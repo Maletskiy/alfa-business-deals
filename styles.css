@@ -1168,3 +1168,6 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .ring__num{font-size:14px;line-height:16px;font-weight:500;color:rgba(3,3,6,.88)}
 
 .ring__num{font-weight:700}
+
+.progress .bar{background:#FFFFFF}
+.progress .bar i{background:#6D3BEF}
