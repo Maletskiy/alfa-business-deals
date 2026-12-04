@@ -94,181 +94,142 @@
       <div class="table">
         <div class="table__head">
           <span class="cell cell--check"><span class="checkbox"></span></span>
-          <span class="cell cell--name"><span class="th__group">Название компании<span class="sort" data-icon="sort"></span></span><span class="th__chev" data-icon="chevron-down"></span></span>
-          <span class="cell cell--num"><span class="th__group">Номер<span class="sort" data-icon="sort"></span></span><span class="th__chev" data-icon="chevron-down"></span></span>
-          <span class="cell cell--status"><span class="th__group">Статус<span class="sort" data-icon="sort"></span></span><span class="th__chev" data-icon="chevron-down"></span></span>
-          <span class="cell cell--sum"><span class="th__group">Сумма<span class="sort sort--on" data-icon="sort"></span></span><span class="th__chev" data-icon="chevron-down"></span></span>
-          <span class="cell cell--date"><span class="th__group">Дата<span class="sort" data-icon="sort"></span></span><span class="th__chev" data-icon="chevron-down"></span></span>
-          <span class="cell cell--menu"></span>
+          <span class="cell cell--name">Компания и действие<span class="sort" data-icon="sort"></span></span>
+          <span class="cell cell--num">Номер<span class="sort" data-icon="sort"></span></span>
+          <span class="cell cell--status">Статус<span class="sort" data-icon="sort"></span></span>
+          <span class="cell cell--sum">Сумма<span class="sort sort--on" data-icon="sort"></span></span>
+          <span class="cell cell--date">Дата<span class="sort" data-icon="sort"></span></span>
+          <span class="cell cell--act"></span>
         </div>
 
-          <div class="table__row" data-kind="pay">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">МР</span>
-                <span class="op-text"><b>ООО «Моулин Роз»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">101</span>
-              <span class="cell cell--status"><span class="badge badge--ok">Исполнен</span></span>
-              <span class="cell cell--sum cell--neg">−24 500,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">Оплата услуг по подготовке флористических композиций. НДС 20%</div>
+        <div class="table__row" data-kind="pay">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">МР</span><span class="op-text"><b>Оплатить счёт №89</b><span>ООО «Моулин Роз» · АО «Альфа-Банк» ··5370</span></span></span>
+            <span class="cell cell--num">101</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Исполнен</span></span>
+            <span class="cell cell--sum cell--neg">−24 500,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><span class="row-done">—</span></span>
           </div>
-          <div class="table__row" data-kind="pay">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">ЮП</span>
-                <span class="op-text"><b>ООО «Юнион Плей»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">20796</span>
-              <span class="cell cell--status"><span class="badge badge--ok">Исполнен</span></span>
-              <span class="cell cell--sum cell--pos">+32 000,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
+        </div>
+        <div class="table__row" data-kind="send">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">ЮП</span><span class="op-text"><b>Отправить платёж в ФНС</b><span>УСН за 3 квартал · срок 28 ноября</span></span></span>
+            <span class="cell cell--num">20796</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Ожидает</span></span>
+            <span class="cell cell--sum cell--neg">−32 000,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Отправить</button></span>
           </div>
-          <div class="table__row" data-kind="pay">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">КС</span>
-                <span class="op-text"><b>ООО «Курьер Сервис»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">100</span>
-              <span class="cell cell--status"><span class="badge badge--ok">Исполнен</span></span>
-              <span class="cell cell--sum cell--neg">−4 000,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">Платёж по счёту №554 от 28.02.2025 за предоставленные услуги по доставке согласно договору №15 от 1 декабря 2022 года. НДС 20%</div>
+        </div>
+        <div class="table__row" data-kind="sign">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">КС</span><span class="op-text"><b>Подписать платёж №1247</b><span>ООО «Курьер Сервис» · счёт 40702···1417 · до 16:00</span></span></span>
+            <span class="cell cell--num">100</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Срочно</span></span>
+            <span class="cell cell--sum cell--neg">−4 000,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Подписать</button></span>
           </div>
-          <div class="table__row" data-kind="pay">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">Р</span>
-                <span class="op-text"><b>ПАО «Ростелеком»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">99</span>
-              <span class="cell cell--status"><span class="badge badge--ok">Исполнен</span></span>
-              <span class="cell cell--sum cell--neg">−8 990,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">Оплата услуг по проведению скоростного интернета в филиале №2 по договору № 123 от 03.02.2025 года. НДС 20%</div>
+          <div class="row__note">Платёж по счёту №554 от 28.02.2025 за услуги по доставке. НДС 20%</div>
+        </div>
+        <div class="table__row" data-kind="pay">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">Р</span><span class="op-text"><b>Оплатить счёт №98</b><span>ПАО «Ростелеком» · интернет в филиале №2</span></span></span>
+            <span class="cell cell--num">99</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Исполнен</span></span>
+            <span class="cell cell--sum cell--neg">−8 990,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><span class="row-done">—</span></span>
           </div>
-          <div class="table__row" data-kind="draft">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">А</span>
-                <span class="op-text"><b>ООО «Абсолют»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">98</span>
-              <span class="cell cell--status"><span class="badge badge--ok">Исполнен</span></span>
-              <span class="cell cell--sum cell--neg">−64 900,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">Платёж за поставку оборудования по договору №8451 от 17.01.2025 г. НДС 20%</div>
+          <div class="row__note">Оплата услуг по проведению интернета. НДС 20%</div>
+        </div>
+        <div class="table__row" data-kind="draft">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">А</span><span class="op-text"><b>Черновик: аренда офиса</b><span>ООО «Сити-Плаза» · не отправлен</span></span></span>
+            <span class="cell cell--num">98</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Черновик</span></span>
+            <span class="cell cell--sum cell--neg">−64 900,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Открыть</button></span>
           </div>
-          <div class="table__row" data-kind="urgent">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">СБ</span>
-                <span class="op-text"><b>ООО «Стройбаза»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">1247</span>
-              <span class="cell cell--status"><span class="badge badge--urgent">Срочно</span></span>
-              <span class="cell cell--sum cell--neg">−1 240 000,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">счёт 40702···1417 · подписать до 16:00</div>
+          <div class="row__note">Платёж за поставку оборудования по договору №8451. НДС 20%</div>
+        </div>
+        <div class="table__row" data-kind="sign">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">СБ</span><span class="op-text"><b>Подписать платёж №1248</b><span>ООО «Стройбаза» · счёт 40702···1417</span></span></span>
+            <span class="cell cell--num">1248</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Ожидает</span></span>
+            <span class="cell cell--sum cell--neg">−1 240 000,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Подписать</button></span>
           </div>
-          <div class="table__row" data-kind="send">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">ПР</span>
-                <span class="op-text"><b>ООО «Прайд»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">89</span>
-              <span class="cell cell--status"><span class="badge badge--wait">Ожидает</span></span>
-              <span class="cell cell--sum cell--neg">−45 000,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">срок сегодня</div>
+        </div>
+        <div class="table__row" data-kind="pay">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">ПР</span><span class="op-text"><b>Оплатить счёт №112</b><span>ООО «Прайд» · срок сегодня</span></span></span>
+            <span class="cell cell--num">89</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Ожидает</span></span>
+            <span class="cell cell--sum cell--neg">−45 000,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Оплатить</button></span>
           </div>
-          <div class="table__row" data-kind="send">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">ФН</span>
-                <span class="op-text"><b>ФНС России</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">4471</span>
-              <span class="cell cell--status"><span class="badge badge--wait">Ожидает</span></span>
-              <span class="cell cell--sum cell--neg">−78 400,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">УСН за 3 квартал · срок 28 ноября</div>
+        </div>
+        <div class="table__row" data-kind="send">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">ФН</span><span class="op-text"><b>Отправить платёж в ФНС</b><span>УСН за 3 квартал · 28 ноября</span></span></span>
+            <span class="cell cell--num">4471</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Ожидает</span></span>
+            <span class="cell cell--sum cell--neg">−78 400,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Отправить</button></span>
           </div>
-          <div class="table__row" data-kind="draft">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">СП</span>
-                <span class="op-text"><b>ООО «Сити-Плаза»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">—</span>
-              <span class="cell cell--status"><span class="badge badge--grey">Черновик</span></span>
-              <span class="cell cell--sum cell--neg">−120 000,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">Черновик: аренда офиса · не отправлен</div>
+        </div>
+        <div class="table__row" data-kind="draft">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">СП</span><span class="op-text"><b>Черновик: зарплатный реестр</b><span>12 сотрудников · не отправлен</span></span></span>
+            <span class="cell cell--num">—</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Черновик</span></span>
+            <span class="cell cell--sum cell--neg">−120 000,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Открыть</button></span>
           </div>
-          <div class="table__row" data-kind="sign">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">ВК</span>
-                <span class="op-text"><b>ООО «Вектор»</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">1249</span>
-              <span class="cell cell--status"><span class="badge badge--wait">Ожидает</span></span>
-              <span class="cell cell--sum cell--neg">−56 000,00 ₽</span>
-              <span class="cell cell--date">27.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">срок завтра · подписать</div>
+        </div>
+        <div class="table__row" data-kind="sign">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">ВК</span><span class="op-text"><b>Подписать платёж №1249</b><span>ООО «Вектор» · срок завтра</span></span></span>
+            <span class="cell cell--num">1249</span>
+            <span class="cell cell--status"><span class="badge badge--neg">Ожидает</span></span>
+            <span class="cell cell--sum cell--neg">−56 000,00 ₽</span>
+            <span class="cell cell--date">27.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Подписать</button></span>
           </div>
-          <div class="table__row" data-kind="draft">
-            <div class="row__cells">
-              <span class="cell cell--check"><span class="checkbox"></span></span>
-              <span class="cell cell--name">
-                <span class="op-ava">ИП</span>
-                <span class="op-text"><b>ИП Савельев А. Н.</b><span>АО «Альфа-Банк» ··5370 (RUR)</span></span>
-              </span>
-              <span class="cell cell--num">—</span>
-              <span class="cell cell--status"><span class="badge badge--amber">Возврат</span></span>
-              <span class="cell cell--sum cell--pos">+12 000,00 ₽</span>
-              <span class="cell cell--date">26.04.2025</span>
-              <span class="cell cell--menu"><span class="dots" data-icon="dots"></span></span>
-            </div>
-            <div class="row__note">Платёж вернулся: неверный БИК · нужно исправить</div>
+        </div>
+        <div class="table__row" data-kind="draft">
+          <div class="row__cells">
+            <span class="cell cell--check"><span class="checkbox"></span></span>
+            <span class="cell cell--name"><span class="op-ava">ИП</span><span class="op-text"><b>Вернуть платёж</b><span>ИП Савельев А. Н. · неверный БИК</span></span></span>
+            <span class="cell cell--num">—</span>
+            <span class="cell cell--status"><span class="badge badge--pos">Возврат</span></span>
+            <span class="cell cell--sum cell--pos">+12 000,00 ₽</span>
+            <span class="cell cell--date">26.04.2025</span>
+            <span class="cell cell--act"><button class="row-act">Исправить</button></span>
           </div>
+          <div class="row__note">Платёж вернулся: неверный БИК · нужно исправить</div>
+        </div>
 
         <div class="pagination">
-          <button class="pagination__per">Показывать по <b>11</b><span class="pagination__caret" data-icon="chevron-down"></span></button>
+          <button class="pagination__per">Показывать по <b>11</b><span class="pagination__caret" data-icon="chevron-down"></span></button>
           <div class="pagination__pages">
             <button class="pg pg--arrow" aria-label="Предыдущая страница"><span data-icon="chevron-left"></span></button>
             <button class="pg pg--on">1</button>
