@@ -144,7 +144,7 @@ function renderFocus(t){
   return `
   <article class="focus ${growth ? 'focus--growth' : 'focus--dark'}" data-task="${t.id}">
     <div class="focus__main">
-      ${(growth || t.urgent || t.due) ? `<span class="focus__timer-line"><span class="focus__plate">${growth ? 'Рекомендуем' : 'Срочно'}${t.due ? ' · ' + t.due : ''}</span>${(t.left || growth) ? `<span class="focus__left-time">${t.left || 'Остался 1 ч 14 мин'}</span>` : ''}</span>` : ''}
+      ${(growth || t.urgent || t.due) ? `<span class="focus__timer-line"><span class="focus__plate">${growth ? 'Рекомендуем' : 'Срочно'}${t.due ? ' · ' + t.due : ''}</span>${(!growth && t.left) ? `<span class="focus__left-time">${t.left}</span>` : ''}</span>` : ''}
       <span class="focus__title">${t.title}</span>
       <span class="focus__sub">${growth ? t.counterparty : [t.counterparty, t.note].filter(Boolean).join('<span class="sep"></span>')}</span>
       <span class="focus__sum ${growth ? 'focus__sum--points' : ''}">${t.sum}</span>
