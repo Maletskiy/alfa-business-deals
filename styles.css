@@ -1265,3 +1265,5 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .focus .focus__timer-line{margin-bottom:8px}
 .focus--growth .focus__main{gap:0}
 .focus--growth .focus__timer-line{margin-bottom:8px}
+.focus .focus__sub{margin-top:4px}
+.focus--growth .focus__sub{margin-top:4px}
