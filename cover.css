@@ -64,3 +64,7 @@ body.cover::before{
   color:#FF6A5C;background:rgba(239,49,36,.16);margin-top:0;
 }
 @media (max-width:560px){.promo__tag{top:18px;font-size:12px;height:26px;padding:0 12px}}
+
+
+/* Тег — первый блок в колонке контента, по центру */
+.promo__tag{position:static;transform:none;margin:0 0 26px;color:#FF6A5C;background:rgba(239,49,36,.16);align-self:center}
