@@ -222,3 +222,5 @@ body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-cont
 
 .m-points{background:#E9E6FF}
 .m-points__badge{font-size:12px}
+
+.m-points__badge{width:32px;height:32px;line-height:32px;flex:0 0 32px;font-size:12px}
