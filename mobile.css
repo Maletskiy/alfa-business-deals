@@ -200,3 +200,8 @@ body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-cont
   margin-top:-20px;padding:28px 16px 16px;border-radius:16px;
   background:linear-gradient(90deg,#EFE9FF 0%,#F6F2FF 60%,#FBFAFF 100%);
 }
+
+/* Плашка действий: отступы слева */
+.m-sheet{padding:8px 20px 28px}
+.m-sheet__item{padding:0 16px;gap:14px}
+.m-sheet__grab{margin-bottom:16px}
