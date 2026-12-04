@@ -25,7 +25,8 @@ window.ICONS = {
  "sort": "<svg width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"> <g clip-path=\"url(#clip0_3_4976)\"> <path d=\"M14 3H2V5H14V3ZM10 7H2V9H10V7ZM2 11H14V13H2V11Z\" fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#090C25\" fill-opacity=\"0.28\"/> </g> <defs> <clipPath id=\"clip0_3_4976\"> <rect width=\"16\" height=\"16\" fill=\"white\"/> </clipPath> </defs> </svg>",
  "chevron-left": "<svg width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"> <path d=\"M18.3327 19.6666L14.666 15.9998L18.3327 12.3333L17.3327 11.3333L12.666 15.9998L17.3327 20.6666L18.3327 19.6666Z\" fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#090C25\" fill-opacity=\"0.28\"/> </svg>",
  "chevron-right": "<svg width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"> <path d=\"M13.666 19.6666L17.3327 15.9999L13.666 12.3333L14.666 11.3333L19.3327 15.9999L14.666 20.6666L13.666 19.6666Z\" fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#040415\" fill-opacity=\"0.47\"/> </svg>",
- "cross": "<svg width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"> <path d=\"M7.05724 8.00006L4 11L5 12L8.00005 8.94287L11 12L12 11L8.94286 8.00006L12 5L11 4L8.00005 7.05725L5 4L4 5L7.05724 8.00006Z\" fill=\"#050B2C\" fill-opacity=\"0.18\"/> </svg>"
+ "cross": "<svg width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"> <path d=\"M7.05724 8.00006L4 11L5 12L8.00005 8.94287L11 12L12 11L8.94286 8.00006L12 5L11 4L8.00005 7.05725L5 4L4 5L7.05724 8.00006Z\" fill=\"#050B2C\" fill-opacity=\"0.18\"/> </svg>",
+ "check": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 12.5l4.5 4.5L19 7.5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
 };
 
 

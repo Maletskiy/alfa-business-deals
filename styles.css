@@ -1171,3 +1171,6 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 
 .progress .bar{background:#FFFFFF}
 .progress .bar i{background:#6D3BEF}
+
+.empty__ico .ic{width:24px;height:24px;display:inline-flex}
+.empty__ico .ic svg{width:24px;height:24px;display:block}
