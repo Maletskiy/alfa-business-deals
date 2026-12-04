@@ -104,3 +104,6 @@ body.m{background:#14161A;display:flex;align-items:center;justify-content:center
 .m-balance{padding:20px;gap:10px}
 .m-balance__label{font-size:14px;line-height:20px}
 .m-balance__sum{font-size:34px;line-height:40px}
+
+.m-scroll > *{flex:0 0 auto}
+.m-focus,.m-list,.m-onb,.m-balance,.m-quick{flex-shrink:0}
