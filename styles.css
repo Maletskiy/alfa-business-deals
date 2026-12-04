@@ -1267,3 +1267,13 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .focus--growth .focus__timer-line{margin-bottom:8px}
 .focus .focus__sub{margin-top:4px}
 .focus--growth .focus__sub{margin-top:4px}
+
+/* Виджет: не хватает средств — предупреждение и кнопка пополнения */
+.forecast__note--warn{background:#FFF1DE;color:#B54708}
+.forecast__topup{
+  display:flex;align-items:center;justify-content:center;height:36px;border-radius:10px;
+  background:rgba(15,25,55,.06);border:0;cursor:pointer;
+  font-size:14px;line-height:20px;font-weight:500;color:rgba(3,3,6,.88);
+  transition:background var(--t-fast) var(--ease),transform var(--t-fast) var(--ease);
+}
+.forecast__topup:hover{background:rgba(15,25,55,.1);transform:translateY(-1px)}

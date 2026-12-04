@@ -19,7 +19,8 @@
         ['Аренда офиса', 'Пт • 16 января', '120 000 ₽']
       ],
       total: ['Всего до 16 января', '618 400 ₽'],
-      note: ['Денег хватает с запасом', false]
+      note: ['Не хватает 68 400 ₽ к 16 января', true],
+      topup: true
     },
     февраль: {
       deals: [
@@ -59,6 +60,8 @@
         '</li>';
       totalLabel.textContent = 'Всего';
       totalEl.textContent = '0 ₽';
+      var prevTop = card.querySelector('[data-topup]');
+      if (prevTop) prevTop.remove();
       note.className = 'forecast__note forecast__note--calm';
       note.innerHTML = '<span class="forecast__dot"></span>Платить в этом месяце нечего';
     } else {
@@ -66,6 +69,15 @@
       totalEl.textContent = data.total[1];
       note.className = 'forecast__note' + (data.note[1] ? ' forecast__note--warn' : '');
       note.innerHTML = '<span class="forecast__dot"></span>' + data.note[0];
+      var oldTop = card.querySelector('[data-topup]');
+      if (oldTop) oldTop.remove();
+      if (data.topup) {
+        var btnTop = document.createElement('button');
+        btnTop.className = 'forecast__topup';
+        btnTop.setAttribute('data-topup', '');
+        btnTop.textContent = 'Пополнить счёт';
+        note.after(btnTop);
+      }
     }
   }
 
