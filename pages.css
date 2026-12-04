@@ -62,3 +62,19 @@
 .page--all .table__head{height:56px;align-items:center}
 .page--all .table__head .cell--check{padding-left:18px;justify-content:flex-start}
 .page--all .table__head .cell--sum{justify-content:flex-start}
+
+/* Таблица «Все дела» держится в границах карточки */
+.page--all .table{overflow:hidden}
+.page--all .table__head,.page--all .row__cells{
+  grid-template-columns:52px minmax(0,1fr) 96px 116px 150px 108px 132px;
+  width:100%;
+}
+.page--all .cell--name{padding-right:8px}
+.page--all .cell--sum{justify-content:flex-end;text-align:right}
+.page--all .cell--act{justify-content:flex-end;padding-right:12px}
+.page--all .row-act{max-width:120px}
+.pagehead{margin-bottom:8px}
+.pagehead__back{height:28px;font-size:13px}
+@media (max-width:1300px){
+  .page--all .table__head,.page--all .row__cells{grid-template-columns:48px minmax(0,1fr) 88px 108px 140px 100px 120px}
+}
