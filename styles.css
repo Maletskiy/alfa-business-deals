@@ -1187,3 +1187,10 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 
 .proto-controls__mobile{font-size:12px;font-weight:500;color:rgba(255,255,255,.86);text-decoration:none;padding:4px 8px;border-radius:8px;transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease)}
 .proto-controls__mobile:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* Link - Альфа-баллы: 212×52 по компоненту из макета */
+.balance__points{width:212px;height:52px;padding:0 14px 0 10px;border-radius:12px;background:#E9E6FF;gap:10px}
+.balance__points-badge{width:32px;height:32px;line-height:32px;flex:0 0 32px;font-size:12px;background:#6D3BEF;color:#fff}
+.balance__points-text b{font-size:17px;line-height:22px;font-weight:700;color:#6D3BEF}
+.balance__points-text span{font-size:13px;line-height:16px;color:rgba(4,4,19,.55)}
+.balance__points-chev{color:#6D3BEF}
