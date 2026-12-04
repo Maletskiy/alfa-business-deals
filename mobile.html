@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Альфа-Бизнес — Дела (мобильная)</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261205v">
-<link rel="stylesheet" href="mobile.css?v=20261205v">
+<link rel="stylesheet" href="styles.css?v=20261205w">
+<link rel="stylesheet" href="mobile.css?v=20261205w">
 </head>
 <body class="m">
 <div class="m-scene"><div class="m-app">
@@ -109,8 +109,31 @@
   </nav>
 
 </div>
+
+  <div class="m-mask" data-mask></div>
+
+  <aside class="m-drawer" aria-label="Меню">
+    <div class="m-drawer__brand"><span class="m-drawer__logo"><img src="assets/logo-mark.png" width="40" height="40" alt=""></span>Альфа-Бизнес</div>
+    <a class="m-drawer__item" href="index.html"><span data-icon="feed"></span>Лента операций</a>
+    <a class="m-drawer__item m-drawer__item--on" href="mobile.html"><span data-icon="clock"></span>Платежи в работе</a>
+    <a class="m-drawer__item" href="#"><span data-icon="upload"></span>Импорт реестров</a>
+    <a class="m-drawer__item" href="#"><span data-icon="doc"></span>Выписка</a>
+    <a class="m-drawer__item" href="#"><span data-icon="card"></span>Счета</a>
+    <a class="m-drawer__item" href="#"><span data-icon="users"></span>Контрагенты</a>
+    <a class="m-drawer__item" href="#"><span data-icon="cards"></span>Карты</a>
+    <a class="m-drawer__item" href="#"><span data-icon="gear"></span>Настроить меню</a>
+  </aside>
+
+  <div class="m-sheet" role="dialog" aria-label="Все действия">
+    <div class="m-sheet__grab"></div>
+    <button class="m-sheet__item"><span data-icon="doc"></span>Скачать выписку</button>
+    <button class="m-sheet__item"><span data-icon="mail"></span>Письмо в банк</button>
+    <button class="m-sheet__item"><span data-icon="plus"></span>Создать платёж</button>
+    <button class="m-sheet__item"><span data-icon="upload"></span>Импорт платежей</button>
+    <button class="m-sheet__item"><span data-icon="users"></span>Себе в Альфа-Банк</button>
+  </div>
 </div>
-<script src="icons.js?v=20261205v"></script>
+<script src="icons.js?v=20261205w"></script>
 <script>
 (function(){
   var app = document.querySelector('.m-app');
@@ -120,6 +143,23 @@
     app.style.setProperty('--k', k.toFixed(3));
   }
   fit(); window.addEventListener('resize', fit);
+})();
+</script>
+<script>
+(function(){
+  var app = document.querySelector('.m-app');
+  var drawer = document.querySelector('.m-drawer');
+  var sheet = document.querySelector('.m-sheet');
+  var mask = document.querySelector('[data-mask]');
+  function close(){
+    drawer.classList.remove('is-open'); sheet.classList.remove('is-open'); mask.classList.remove('is-on');
+  }
+  function openDrawer(){ drawer.classList.add('is-open'); mask.classList.add('is-on'); }
+  function openSheet(){ sheet.classList.add('is-open'); mask.classList.add('is-on'); }
+  document.querySelector('.m-head__back').addEventListener('click', openDrawer);
+  document.querySelector('.m-pill--more').addEventListener('click', openSheet);
+  mask.addEventListener('click', close);
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
 })();
 </script>
 </body>
