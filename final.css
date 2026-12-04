@@ -32,3 +32,6 @@ body.fin::before{
   .promo__punch{font-size:20px;line-height:26px;margin-top:20px}
   .promo__cta{width:100%;justify-content:center}
 }
+
+.promo--fin .promo__name--fin{color:#fff;margin:28px 0 0}
+.promo--fin .promo__tag{margin-top:0}
