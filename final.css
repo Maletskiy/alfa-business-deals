@@ -35,3 +35,17 @@ body.fin::before{
 
 .promo--fin .promo__name--fin{color:#fff;margin:28px 0 0}
 .promo--fin .promo__tag{margin-top:0}
+
+/* Вторая, менее акцентная кнопка рядом с основной */
+.promo__actions{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:40px;flex-wrap:wrap}
+.promo__actions .promo__cta{margin-top:0}
+.promo__cta--ghost{
+  background:transparent;color:rgba(255,255,255,.86);
+  border:1px solid rgba(255,255,255,.22);box-shadow:none;
+  font-size:16px;font-weight:500;height:56px;padding:0 22px;
+}
+.promo__cta--ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.34);color:#fff;transform:translateY(-1px);box-shadow:none}
+@media (max-width:560px){
+  .promo__actions{width:100%;flex-direction:column-reverse;gap:10px}
+  .promo__actions .promo__cta{width:100%;justify-content:center}
+}
