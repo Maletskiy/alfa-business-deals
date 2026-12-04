@@ -95,7 +95,11 @@ h1,h2,h3,h4,p{margin:0}
   top:0;
   height:100vh;
 }
-.nav__logo{height:64px;padding:0 12px;display:flex;align-items:center;text-decoration:none}
+.nav__logo{
+  height:72px;flex:0 0 72px;
+  display:flex;align-items:center;gap:10px;
+  padding:0 16px;
+}
 .nav__ask{
   display:flex;align-items:center;gap:12px;white-space:nowrap;
   height:48px;padding:0 16px;border-radius:10px;
@@ -126,7 +130,7 @@ h1,h2,h3,h4,p{margin:0}
   border-bottom:0;
   position:sticky;top:0;z-index:20;
 }
-.brand{display:inline-flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:9px}
 .brand__mark{color:var(--red);display:inline-flex;width:32px;height:32px}
 .brand__mark svg{width:32px;height:32px}
 .brand__text{font-size:18px;font-weight:600;letter-spacing:-.01em}
