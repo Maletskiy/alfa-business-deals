@@ -1277,3 +1277,14 @@ body[data-state="overload"] .focus{margin-bottom:2px}
   transition:background var(--t-fast) var(--ease),transform var(--t-fast) var(--ease);
 }
 .forecast__topup:hover{background:rgba(15,25,55,.1);transform:translateY(-1px)}
+
+/* Баллы: ноль — серая подложка, кружок остаётся фиолетовым */
+.balance__points--zero{background:#F0F1F4}
+.balance__points--zero .balance__points-badge{background:#6D3BEF;color:#fff}
+.balance__points--zero .balance__points-text b{color:rgba(4,4,19,.55)}
+.balance__points--zero .balance__points-text span{color:rgba(4,4,19,.38)}
+.balance__points--zero .balance__points-chev{color:rgba(4,4,19,.38)}
+
+/* Красная кнопка пополнения при нехватке средств */
+.forecast__topup{background:#EF3124;color:#fff}
+.forecast__topup:hover{background:#DC2A1E}

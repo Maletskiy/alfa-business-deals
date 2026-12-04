@@ -186,6 +186,19 @@ function renderList(){
   if (priority) priority.style.display = (focus || tasks.length) ? '' : 'none';
   const rest = tasks.filter(t => t !== focus);
 
+  if (current === 'new'){
+    list.innerHTML = `
+      <div class="empty">
+        <span class="empty__ico"><span class="ic" data-icon="check"></span></span>
+        <span class="empty__text">
+          <span class="empty__title">В январе дел нет</span>
+          <span class="empty__sub">Как только появятся платежи или поручения, они окажутся здесь.</span>
+        </span>
+        <button class="btn btn--outline">Создать платёж</button>
+      </div>`;
+    return;
+  }
+
   if (!focus && !tasks.length){
     list.innerHTML = `
       <div class="empty">

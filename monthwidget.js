@@ -19,8 +19,7 @@
         ['Аренда офиса', 'Пт • 16 января', '120 000 ₽']
       ],
       total: ['Всего до 16 января', '618 400 ₽'],
-      note: ['Не хватает 68 400 ₽ к 16 января', true],
-      topup: true
+      note: ['Денег хватает с запасом', false]
     },
     февраль: {
       deals: [
@@ -36,8 +35,17 @@
   var IN = { январь: 'январе', февраль: 'феврале', март: 'марте' };
   var current = 'январь';
 
+  function stateName() { return document.body.dataset.state || 'default'; }
+
   function render(month) {
     var data = MONTHS[month];
+    var st = stateName();
+    if (month === 'январь' && st === 'overload') {
+      data = Object.assign({}, data, { note: ['Не хватает 68 400 ₽ к 16 января', true], topup: true, hideLink: true });
+    }
+    if (month === 'январь' && st === 'new') {
+      data = { deals: [], next: '5 февраля, 420 000 ₽' };
+    }
     current = month;
     label.textContent = month;
     label.textContent = IN[month];
@@ -67,6 +75,8 @@
     } else {
       totalLabel.textContent = data.total[0];
       totalEl.textContent = data.total[1];
+      var linkEl2 = card.querySelector('.forecast__link');
+      if (linkEl2) linkEl2.style.display = data.hideLink ? 'none' : '';
       note.className = 'forecast__note' + (data.note[1] ? ' forecast__note--warn' : '');
       note.innerHTML = '<span class="forecast__dot"></span>' + data.note[0];
       var oldTop = card.querySelector('[data-topup]');
@@ -119,4 +129,8 @@
   });
 
   render('январь');
+
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('[data-state]')) setTimeout(function () { render(current); }, 30);
+  });
 })();
