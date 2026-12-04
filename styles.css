@@ -1221,3 +1221,25 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 }
 .proto-mobile-cta:hover{background:#DC2A1E;transform:translateY(-1px);box-shadow:0 16px 36px rgba(239,49,36,.42)}
 @media (max-width:900px){.proto-mobile-cta{right:16px;bottom:84px;height:44px}}
+
+/* Баланс не разваливается на промежуточных ширинах */
+.balance{overflow:hidden}
+.balance__sum{font-size:clamp(32px,3.05vw,48px);line-height:1.08;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.balance__offer{flex-wrap:wrap}
+.balance__offer-line{flex-wrap:wrap;height:auto;row-gap:6px}
+.balance__chip{flex-shrink:0}
+.balance__offer-close{position:absolute;right:16px;top:71px;margin:0}
+.balance__inner{position:relative}
+.balance__points{width:100%;max-width:212px}
+.balance__points-text span{max-width:100px}
+
+/* Третья колонка уезжает на новую строку раньше */
+@media (max-width:1500px){
+  .hero{grid-template-columns:minmax(0,1fr) 294px}
+  .offers{grid-column:1 / -1;grid-template-columns:repeat(3,1fr);grid-template-rows:none}
+  .offer{min-height:120px}
+}
+@media (max-width:1180px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .offers{grid-template-columns:1fr}
+}
