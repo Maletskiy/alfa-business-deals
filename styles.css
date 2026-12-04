@@ -1088,3 +1088,8 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .progress__steps{height:4px;display:flex;gap:4px}
 .progress .btn--dark{background:rgba(3,3,6,.88);border-radius:12px;height:48px}
 .progress__reward{border-top:1px solid rgba(3,3,6,.08)}
+
+/* Тёмный баннер: графитовый градиент без красного, тонкий контур слева */
+.focus--dark{background:linear-gradient(100deg,#131519 0%,#1A1D21 52%,#3D4147 100%)}
+.focus::before{width:2px;border-radius:0;background:#EF3124}
+.focus--growth::before{background:#6D3BEF}
