@@ -15,32 +15,32 @@ const STATES = {
     tasks: [
       { id: 't1', kind: 'op', type: 'sign', urgent: true,
         title: 'Подписать платёж №1247', counterparty: 'ООО «Стройбаза»',
-        sum: '1 240 000 ₽', note: 'счёт 40702···1417', due: 'до 16:00', left: 'Осталась 1 ч 14 мин',
+        sum: '1 240 000 ₽', note: 'счёт 40702···1417', due: 'до 16:00', left: 'Осталась 1 ч 14 мин',
         action: 'Подписать' },
       { id: 't2', kind: 'op', type: 'pay',
         title: 'Оплатить счёт №89', counterparty: 'ООО «Прайд»',
         sum: '45 000 ₽', note: 'срок сегодня', action: 'Оплатить' },
       { id: 't3', kind: 'op', type: 'send',
-        title: 'Отправить платёж в ФНС', counterparty: 'УСН за 3 квартал',
+        title: 'Отправить платёж в ФНС', counterparty: 'УСН за 3 квартал',
         sum: '78 400 ₽', note: 'срок 28 ноября', action: 'Отправить' },
       { id: 't4', kind: 'op', type: 'draft',
         title: 'Черновик: аренда офиса', counterparty: 'ООО «Сити-Плаза»',
-        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
+        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
       { id: 't5', kind: 'op', type: 'sign',
         title: 'Подписать платёж №1248', counterparty: 'ООО «Разрушайбаза»',
         sum: '78 400 ₽', note: 'счёт 40702···1417', action: 'Подписать' },
       { id: 't6', kind: 'op', type: 'draft',
         title: 'Черновик: аренда офиса', counterparty: 'ООО «Сити-Плаза»',
-        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
+        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
       { id: 't7', kind: 'op', type: 'pay',
-        title: 'Оплатить интернет и связь', counterparty: 'ПАО «Ростелеком»',
+        title: 'Оплатить интернет и связь', counterparty: 'ПАО «Ростелеком»',
         sum: '6 300 ₽', note: 'срок 1 декабря', action: 'Оплатить' },
       { id: 't8', kind: 'op', type: 'sign',
         title: 'Подписать платёж №1249', counterparty: 'ООО «Вектор»',
         sum: '56 000 ₽', note: 'срок завтра', action: 'Подписать' }
     ],
     onboarding: { done: 2, total: 7, points: '1 000',
-      next: { title: 'Защитите бизнес от блокировок', min: '1 мин', points: '500' } }
+      next: { title: 'Защитите бизнес от блокировок', min: '1 мин', points: '500' } }
   },
 
   nourgent: {
@@ -49,27 +49,27 @@ const STATES = {
         title: 'Оплатить счёт №89', counterparty: 'ООО «Прайд»',
         sum: '45 000 ₽', note: 'срок сегодня', action: 'Оплатить' },
       { id: 'n2', kind: 'op', type: 'send',
-        title: 'Отправить платёж в ФНС', counterparty: 'УСН за 3 квартал',
+        title: 'Отправить платёж в ФНС', counterparty: 'УСН за 3 квартал',
         sum: '78 400 ₽', note: 'срок 28 ноября', action: 'Отправить' },
       { id: 'n3', kind: 'op', type: 'draft',
         title: 'Черновик: аренда офиса', counterparty: 'ООО «Сити-Плаза»',
-        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
+        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
       { id: 'n4', kind: 'op', type: 'pay',
-        title: 'Оплатить интернет и связь', counterparty: 'ПАО «Ростелеком»',
+        title: 'Оплатить интернет и связь', counterparty: 'ПАО «Ростелеком»',
         sum: '6 300 ₽', note: 'срок 1 декабря', action: 'Оплатить' }
     ],
     focusGrowth: { id: 'g1', kind: 'growth', type: 'star',
-      title: 'Защитите бизнес от блокировок',
-      counterparty: 'Проверка по 115-ФЗ занимает минуту',
-      sum: '+500 баллов', note: '1 мин', action: 'Выполнить' },
+      title: 'Защитите бизнес от блокировок',
+      counterparty: 'Проверка по 115-ФЗ занимает минуту',
+      sum: '+ 500 баллов', note: '1 мин', action: 'Выполнить' },
     onboarding: { done: 2, total: 7, points: '1 000',
       next: { title: 'Пополнить счёт', min: '1 мин', points: '500' } }
   },
 
   empty: {
     tasks: [],
-    empty: { title: 'На сегодня дел нет',
-      sub: 'Все платежи и поручения закрыты. Следующая проверка — завтра в 9:00.' },
+    empty: { title: 'На сегодня дел нет',
+      sub: 'Все платежи и поручения закрыты. Следующая проверка — завтра в 9:00.' },
     onboarding: { done: 7, total: 7, points: '3 500', next: null }
   },
 
@@ -77,7 +77,7 @@ const STATES = {
     tasks: [
       { id: 'o1', kind: 'op', type: 'sign', urgent: true,
         title: 'Подписать платёж №1251', counterparty: 'ООО «Металл-Торг»',
-        sum: '2 480 000 ₽', note: 'счёт 40702···8814', due: 'до 18:00', left: 'осталось 4 ч 02 мин',
+        sum: '2 480 000 ₽', note: 'счёт 40702···8814', due: 'до 18:00', left: 'осталось 4 ч 02 мин',
         action: 'Подписать' },
       { id: 'o2', kind: 'op', type: 'sign',
         title: 'Подписать платёж №1252', counterparty: 'ООО «Северный лес»',
@@ -86,41 +86,41 @@ const STATES = {
         title: 'Оплатить счёт №112', counterparty: 'ООО «Дизайн-Студия»',
         sum: '88 000 ₽', note: 'срок сегодня', action: 'Оплатить' },
       { id: 'o4', kind: 'op', type: 'send',
-        title: 'Отправить платёж в ФНС', counterparty: 'УСН за 3 квартал',
+        title: 'Отправить платёж в ФНС', counterparty: 'УСН за 3 квартал',
         sum: '78 400 ₽', note: 'срок 28 ноября', action: 'Отправить' },
       { id: 'o5', kind: 'op', type: 'send',
         title: 'Отправить зарплатный реестр', counterparty: '12 сотрудников',
         sum: '420 000 ₽', note: 'срок 5 декабря', action: 'Отправить' },
       { id: 'o6', kind: 'op', type: 'draft',
         title: 'Черновик: аренда офиса', counterparty: 'ООО «Сити-Плаза»',
-        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
+        sum: '120 000 ₽', note: 'не отправлен', action: 'Открыть' },
       { id: 'o7', kind: 'op', type: 'draft',
         title: 'Черновик: частичная оплата', counterparty: 'ООО «Темп»',
-        sum: '150 000 ₽', note: 'не отправлен', action: 'Открыть' },
+        sum: '150 000 ₽', note: 'не отправлен', action: 'Открыть' },
       { id: 'o8', kind: 'op', type: 'pay',
         title: 'Платёж вернулся: неверный БИК', counterparty: 'ИП Савельев А. Н.',
         sum: '12 000 ₽', note: 'нужно исправить', action: 'Исправить' },
       { id: 'o9', kind: 'op', type: 'pay',
-        title: 'Оплатить интернет и связь', counterparty: 'ПАО «Ростелеком»',
+        title: 'Оплатить интернет и связь', counterparty: 'ПАО «Ростелеком»',
         sum: '6 300 ₽', note: 'срок 1 декабря', action: 'Оплатить' },
       { id: 'o10', kind: 'op', type: 'pay',
         title: 'Оплатить охрану офиса', counterparty: 'ООО «Гарант»',
         sum: '34 000 ₽', note: 'срок 3 декабря', action: 'Оплатить' }
     ],
     onboarding: { done: 6, total: 7, points: '3 000',
-      next: { title: 'Перевести без комиссии с подпиской', min: '1 мин', points: '500' } }
+      next: { title: 'Перевести без комиссии с подпиской', min: '1 мин', points: '500' } }
   },
 
   new: {
     tasks: [],
     empty: { title: 'Пока дел нет',
-      sub: 'Как только появится платёж или счёт — он будет здесь.' },
+      sub: 'Как только появится платёж или счёт — он будет здесь.' },
     onboarding: { done: 0, total: 7, points: '0',
       next: { title: 'Изучите условия тарифа', min: '2 мин', points: '500' } },
     focusGrowth: { id: 'g0', kind: 'growth', type: 'star',
       title: 'Настройте безопасность платежей',
-      counterparty: 'Это займёт 1 минуту, а платежи перестанут блокироваться',
-      sum: '+500 баллов', note: '1 мин', action: 'Начать' }
+      counterparty: 'Это займёт 1 минуту, а платежи перестанут блокироваться',
+      sum: '+ 500 баллов', note: '1 мин', action: 'Начать' }
   }
 };
 
@@ -241,7 +241,7 @@ function renderProgress(compactNext){
     const sum = pill.querySelector('.balance__points-text b');
     const cap = pill.querySelector('.balance__points-text span');
     if (sum) sum.textContent = zero ? '0 баллов' : earned.toLocaleString('ru-RU') + ' баллов';
-    if (cap) cap.textContent = zero ? 'пока не начислено' : (done ? 'всего накоплено' : 'накоплено · награды');
+    if (cap) cap.textContent = zero ? 'пока не начислено' : (done ? 'всего накоплено' : 'накоплено · награды');
   }
 
   const ring = `
@@ -286,7 +286,7 @@ function renderProgress(compactNext){
   }
 
   const leftHint = o.done === 0
-    ? 'Начните с первого шага'
+    ? 'Начните с первого шага'
     : 'Осталось ' + (o.total - o.done) + ' ' + plural(o.total - o.done) + ' · ' + earned.toLocaleString('ru-RU') + ' баллов';
 
   box.className = 'progress';
@@ -323,11 +323,11 @@ function renderProgress(compactNext){
 
 function nextHint(n){
   const map = {
-    'Защитите бизнес от блокировок': ' · проверка по 115-ФЗ',
-    'Пополнить счёт': ' · без комиссии',
+    'Защитите бизнес от блокировок': ' · проверка по 115-ФЗ',
+    'Пополнить счёт': ' · без комиссии',
     'Изучите условия тарифа': ' · сравнение тарифов',
-    'Перевести без комиссии с подпиской': ' · до 5 переводов',
-    'Подключить налоговую копилку': ' · автоплатежи в бюджет'
+    'Перевести без комиссии с подпиской': ' · до 5 переводов',
+    'Подключить налоговую копилку': ' · автоплатежи в бюджет'
   };
   return map[n.title] || '';
 }
@@ -391,8 +391,8 @@ function bumpProgress(){
 const POOL = [
   'Изучите условия тарифа',
   'Пополнить счёт',
-  'Защитите бизнес от блокировок',
-  'Перевести без комиссии с подпиской',
+  'Защитите бизнес от блокировок',
+  'Перевести без комиссии с подпиской',
   'Подключить налоговую копилку',
   'Настроить шаблоны платежей',
   'Добавить второго пользователя'
