@@ -211,3 +211,5 @@ body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-cont
   padding-top:40px;
   margin-top:calc(100px - var(--balH, 269px));
 }
+
+.m-points{margin-top:calc(84px - var(--balH, 269px))}
