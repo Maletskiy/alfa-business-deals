@@ -78,3 +78,9 @@
 @media (max-width:1300px){
   .page--all .table__head,.page--all .row__cells{grid-template-columns:48px minmax(0,1fr) 88px 108px 140px 100px 120px}
 }
+
+.pagehead__back{display:inline-flex;width:max-content}
+.row-act{opacity:1;transform:none}
+.row-done{color:rgba(4,4,19,.28);font-size:13px;padding-right:4px}
+.table__row:hover .row-act{background:rgba(15,25,55,.1)}
+.table__row:hover .row-act:hover{background:#EF3124;color:#fff}
