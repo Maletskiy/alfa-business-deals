@@ -1184,3 +1184,6 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .deals__list{gap:16px}
 
 .table__row:last-of-type{border-bottom:1px solid #E7E8EB}
+
+.proto-controls__mobile{font-size:12px;font-weight:500;color:rgba(255,255,255,.86);text-decoration:none;padding:4px 8px;border-radius:8px;transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease)}
+.proto-controls__mobile:hover{background:rgba(255,255,255,.14);color:#fff}
