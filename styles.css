@@ -1194,3 +1194,9 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .balance__points-text b{font-size:17px;line-height:22px;font-weight:700;color:#6D3BEF}
 .balance__points-text span{font-size:13px;line-height:16px;color:rgba(4,4,19,.55)}
 .balance__points-chev{color:#6D3BEF}
+
+.balance__points-text{min-width:0}
+.balance__points-text b{white-space:nowrap}
+.balance__points-text span{font-size:12px;line-height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:132px}
+.balance__points-chev{width:16px;height:16px;flex:0 0 16px;display:inline-flex}
+.balance__points-chev svg{width:100%;height:100%;display:block}
