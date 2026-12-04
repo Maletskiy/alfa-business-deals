@@ -1174,3 +1174,11 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 
 .empty__ico .ic{width:24px;height:24px;display:inline-flex}
 .empty__ico .ic svg{width:24px;height:24px;display:block}
+
+/* Карточка дел — сетка из узла Frame 29 */
+.deals__card{gap:16px;padding:24px}
+.deals__head{height:20px}
+.deals__title{font-size:16px;line-height:20px;font-weight:700}
+.deals__all{height:16px;font-size:14px;line-height:16px;padding:0;border-radius:0;background:none;color:rgba(3,3,6,.55)}
+.deals__all:hover{background:none;color:rgba(3,3,6,.88)}
+.deals__list{gap:16px}

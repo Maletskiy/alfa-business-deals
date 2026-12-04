@@ -124,7 +124,7 @@ const STATES = {
   }
 };
 
-const VISIBLE_QUEUE = 99;
+const VISIBLE_QUEUE = 5;
 
 const $  = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
