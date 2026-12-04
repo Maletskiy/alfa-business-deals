@@ -1098,3 +1098,12 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .focus{overflow:hidden}
 .focus::before{width:3px;border-radius:12px 0 0 12px;background:#EF3124}
 .focus--growth::before{background:#6D3BEF}
+
+/* Рекомендуемый баннер — значения из макета */
+.focus--growth{background:#F6F8FF;padding:16px;border-radius:12px;gap:16px;height:132px}
+.focus--growth .focus__plate{background:#6D3BEF;color:#fff;height:20px;padding:0 8px;border-radius:6px;font-size:12px;line-height:14px;font-weight:500}
+.focus--growth .focus__left-time{color:#6D3BEF;font-size:12px;line-height:14px}
+.focus--growth .focus__title{font-size:18px;line-height:22px;font-weight:700;color:rgba(3,3,6,.88)}
+.focus--growth .focus__sub{font-size:12px;line-height:16px;color:rgba(4,4,19,.55)}
+.focus--growth .focus__sum{font-size:18px;line-height:22px;font-weight:700;color:#6D3BEF}
+.focus--growth .btn--soft{height:36px;border-radius:9px;background:rgba(3,3,6,.88);color:#fff;padding:0 20px;font-size:14px;font-weight:500}
