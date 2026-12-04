@@ -295,6 +295,10 @@ function renderProgress(compactNext){
       </div>
     </div>
 
+    <div class="progress__steps" aria-hidden="true">
+      ${Array.from({length:o.total},(_,i)=>`<span class="step ${i < o.done ? 'step--done' : ''}"></span>`).join('')}
+    </div>
+
     ${compactNext ? '' : `<div class="progress__next">
       <span class="progress__next-label">Следующий шаг<span class="progress__points">+${o.next.points}</span></span>
       <span class="progress__next-title">${o.next.title}</span>
