@@ -1288,3 +1288,9 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 /* Красная кнопка пополнения при нехватке средств */
 .forecast__topup{background:#EF3124;color:#fff}
 .forecast__topup:hover{background:#DC2A1E}
+
+/* Онбординг: блок награды прижат к низу карточки вместе с разделителем */
+.progress{justify-content:flex-start}
+.progress .progress__divider{margin-top:auto}
+.progress .progress__reward{margin-top:0}
+.progress__next{margin-bottom:0}
