@@ -1330,3 +1330,6 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 }
 .queue-empty__text{font-size:14px;line-height:20px;color:rgba(4,4,19,.55);max-width:60ch}
 .queue-empty .btn--outline{flex:0 0 auto;height:36px}
+
+/* Рекомендуем: «+500 баллов» на одном уровне с заголовком */
+.focus--growth .focus__right{padding-top:28px}
