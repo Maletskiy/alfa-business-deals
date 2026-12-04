@@ -1,0 +1,36 @@
+body.fin{
+  margin:0;min-height:100vh;background:#14161A;color:#fff;overflow-x:hidden;
+  font-family:var(--font,-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif);
+  display:flex;align-items:center;justify-content:center;padding:32px 20px;
+}
+body.fin::before{
+  content:"";position:fixed;inset:0;pointer-events:none;
+  background:radial-gradient(55% 55% at 18% 8%,rgba(239,49,36,.30) 0%,rgba(239,49,36,0) 70%),
+             radial-gradient(50% 50% at 82% 92%,rgba(109,59,239,.26) 0%,rgba(109,59,239,0) 72%);
+}
+.fin__confetti{position:fixed;inset:0;pointer-events:none;z-index:1}
+.fin__wrap{position:relative;z-index:2;width:100%;max-width:760px}
+.fin__card{
+  position:relative;overflow:hidden;border-radius:24px;padding:44px;
+  background:linear-gradient(100deg,#131519 0%,#1A1D21 52%,#3D4147 100%);
+  border:1px solid rgba(255,255,255,.1);
+}
+.fin__card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#EF3124}
+.fin__tag{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;background:rgba(239,49,36,.16);color:#FF8C82;font-size:13px;font-weight:500}
+.fin__title{margin:24px 0 16px;font-size:44px;line-height:52px;font-weight:700;letter-spacing:-.02em}
+.fin__lead{margin:0 0 14px;font-size:18px;line-height:28px;color:rgba(255,255,255,.78);max-width:58ch}
+.fin__lead--strong{font-size:22px;line-height:30px;font-weight:700;color:#fff;margin-top:22px}
+.fin__cta{
+  display:inline-flex;align-items:center;gap:10px;height:60px;padding:0 30px;margin-top:26px;border-radius:14px;
+  background:#EF3124;color:#fff;text-decoration:none;font-size:18px;font-weight:600;
+  box-shadow:0 14px 40px rgba(239,49,36,.34);
+  transition:background 200ms cubic-bezier(.22,.8,.24,1),transform 200ms cubic-bezier(.22,.8,.24,1);
+}
+.fin__cta:hover{background:#DC2A1E;transform:translateY(-2px)}
+.fin__hint{margin:18px 0 0;font-size:14px;color:rgba(255,255,255,.45)}
+@media (max-width:640px){
+  .fin__card{padding:28px 20px}
+  .fin__title{font-size:28px;line-height:34px}
+  .fin__lead{font-size:16px;line-height:24px}
+  .fin__cta{width:100%;justify-content:center}
+}
