@@ -266,3 +266,13 @@ body.m{height:100vh;overflow:hidden;display:flex;align-items:center;justify-cont
 .m-ring--rich::before{display:none}
 .m-ring--rich span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
 .m-sheet__item--on{background:rgba(15,25,55,.06);font-weight:600}
+
+.m-onb__done{font-size:14px;line-height:20px;color:rgba(4,4,19,.55)}
+.m-points--zero{background:#EFEFF3}
+.m-points--zero .m-points__badge{background:#6D3BEF;color:#fff}
+.m-points--zero .m-points__text b{color:rgba(4,4,19,.55)}
+.m-points--zero .m-points__text span{color:rgba(4,4,19,.38)}
+.m-onb__next{display:flex;align-items:center;justify-content:space-between}
+.m-onb__label{font-size:14px;line-height:20px;font-weight:500;color:#6D3BEF}
+.m-onb__points{display:inline-flex;align-items:center;gap:6px;font-size:14px;line-height:20px;font-weight:700;color:#6D3BEF}
+.m-onb__points i{width:20px;height:20px;border-radius:50%;background:#6D3BEF;color:#fff;font-size:11px;line-height:20px;font-style:normal;text-align:center}

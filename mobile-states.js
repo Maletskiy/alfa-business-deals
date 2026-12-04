@@ -65,20 +65,53 @@
     }).join('') + '</ul>';
   }
 
+  var NEXT = {
+    default: ['Защитите бизнес от блокировок', 'Выполнить за 1 минуту'],
+    nourgent: ['Пополните счёт до пятницы', 'Пополнить счёт'],
+    overload: ['Подпишите платёж №1251', 'Подписать'],
+    new: ['Изучите условия тарифа', 'Выполнить за 1 минуту']
+  };
+
   function onbHTML(st) {
     var d = ONB[st] || ONB.default;
     var done = d[0], total = d[1];
     var segs = '';
     for (var i = 0; i < total; i++) segs += '<i class="' + (i < done ? 'on' : '') + '"></i>';
-    return '<div class="m-onb__head"><b>Онбординг</b><a class="m-onb__all" href="#">Все задания</a></div>' +
-      '<div class="m-onb__top"><div class="m-ring m-ring--rich"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="24" fill="none" stroke="#E7E8EB" stroke-width="4"/>' +
-      '<circle cx="28" cy="28" r="24" fill="none" stroke="#030306" stroke-width="4" stroke-linecap="round" stroke-dasharray="' + (150.8 * done / total).toFixed(1) + ' 150.8" transform="rotate(-90 28 28)"/></svg><span>' + done + '/' + total + '</span></div>' +
+    var head = '<div class="m-onb__head"><b>Онбординг</b><a class="m-onb__all" href="#">Все задания</a></div>';
+    var top = '<div class="m-onb__top"><div class="m-ring m-ring--rich"><svg viewBox="0 0 56 56">' +
+      '<circle cx="28" cy="28" r="24" fill="none" stroke="#E7E8EB" stroke-width="4"/>' +
+      '<circle cx="28" cy="28" r="24" fill="none" stroke="#030306" stroke-width="4" stroke-linecap="round" stroke-dasharray="' +
+      (150.8 * done / total).toFixed(1) + ' 150.8" transform="rotate(-90 28 28)"/></svg><span>' + done + '/' + total + '</span></div>' +
       '<div class="m-onb__facts"><b>' + d[2] + '</b><span>' + d[3] + '</span></div></div>' +
       '<div class="m-steps">' + segs + '</div>';
+
+    var reward = '<div class="m-reward"><span>До награды</span><b>' +
+      (done === total ? 'Начислено 3 500' : '2 500 баллов') + '</b><div class="m-bar"><i style="width:' +
+      Math.round(100 * done / total) + '%"></i></div><small>Месяц «Бухгалтерии» за 3 500 баллов</small></div>';
+
+    if (st === 'empty') {
+      return head + top + '<div class="m-onb__done">Все задания закрыты — начислено 3 500 баллов</div>' + reward;
+    }
+    var nx = NEXT[st] || NEXT.default;
+    return head + top +
+      '<div class="m-onb__next"><span class="m-onb__label">Следующий шаг</span>' +
+      '<span class="m-onb__points">+500 <i>А</i></span></div>' +
+      '<h3 class="m-onb__title">' + nx[0] + '</h3>' +
+      '<button class="m-btn m-btn--dark m-btn--full">' + nx[1] + '</button>' + reward;
   }
+
+  var POINTS = { default: '1 000', nourgent: '1 500', overload: '500', new: '0', empty: '3 500' };
 
   function apply(st) {
     body.dataset.mstate = st;
+    var pts = document.querySelector('.m-points');
+    if (pts) {
+      var val = POINTS[st] || '0';
+      var zero = val === '0';
+      pts.classList.toggle('m-points--zero', zero);
+      pts.querySelector('b').textContent = val + ' баллов';
+      pts.querySelector('.m-points__text span').textContent = zero ? 'Пока не начислено' : 'Накоплено';
+    }
     var banner = document.querySelector('.m-focus');
     var list = document.querySelector('.m-list, .m-empty');
     var onb = document.querySelector('.m-onb');
