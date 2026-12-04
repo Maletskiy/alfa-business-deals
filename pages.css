@@ -84,3 +84,6 @@
 .row-done{color:rgba(4,4,19,.28);font-size:13px;padding-right:4px}
 .table__row:hover .row-act{background:rgba(15,25,55,.1)}
 .table__row:hover .row-act:hover{background:#EF3124;color:#fff}
+
+/* Основной контент «Все дела» — та же фиксированная ширина, что в дашборде */
+main.page--all{max-width:1384px;margin:0 auto;width:100%}
