@@ -990,3 +990,27 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 .deals__all span{width:16px;height:16px;display:inline-flex}
 .deals__all span svg{width:100%;height:100%;display:block}
 .deals__card .priority{margin-top:-4px}
+
+/* Баннер дела — по обновлённому макету */
+.focus{height:132px;padding:16px;border-radius:12px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.focus__main{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1 1 auto}
+.focus__timer-line{display:inline-flex;align-items:center;gap:8px;font-size:12px;line-height:14px;font-weight:500;color:#EF3124}
+.focus__dot{width:20px;height:20px;border-radius:6px;background:#EF3124;flex:0 0 20px;display:inline-block;position:relative}
+.focus__dot::after{content:"";position:absolute;inset:6px;border-radius:50%;background:#fff;opacity:.9}
+.focus__title{font-size:18px;line-height:22px;font-weight:700;color:#fff}
+.focus__sub{font-size:12px;line-height:16px;color:#A9B1BD}
+.focus__sum{font-size:18px;line-height:22px;font-weight:700;color:#fff}
+.focus__actions{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.focus--growth{height:132px}
+.focus--growth .focus__title{color:rgba(3,3,6,.88)}
+.focus--growth .focus__sub{color:rgba(4,4,19,.55);font-size:14px;line-height:20px}
+.focus--growth .focus__timer-line{color:#6D3BEF}
+.focus--growth .focus__dot{background:rgba(109,59,239,.16)}
+.focus--growth .focus__dot::after{background:#6D3BEF;inset:7px}
+
+/* выравнивание баннера: текст слева, кнопки справа */
+.focus{align-items:center;justify-content:flex-start;gap:16px}
+.focus__main{flex:1 1 auto;min-width:0;align-items:flex-start}
+.focus__actions{margin-left:auto;flex:0 0 auto;display:flex;align-items:center;gap:12px}
+.focus__title,.focus__sub,.focus__sum,.focus__timer-line{max-width:100%}
+.focus{flex-direction:row}

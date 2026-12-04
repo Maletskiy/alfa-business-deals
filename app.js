@@ -141,19 +141,13 @@ function fmtTask(t){
 
 function renderFocus(t){
   const growth = t.kind === 'growth';
-  const right = [];
-  if (t.left) right.push(`<span class="focus__timer">${t.left}</span>`);
-  if (growth) right.push('<span class="focus__timer">1 мин</span>');
-  right.push(`<span class="focus__sum ${growth ? 'focus__sum--points' : ''}">${t.sum}</span>`);
   return `
   <article class="focus ${growth ? 'focus--growth' : 'focus--dark'}" data-task="${t.id}">
-    <div class="focus__row">
-      <div class="focus__main">
-        <span class="focus__eyebrow">${growth ? 'Рекомендуем' : 'Срочно'}${t.due ? ' · ' + t.due : ''}</span>
-        <span class="focus__title">${t.title}</span>
-        <span class="focus__sub">${growth ? t.counterparty : [t.counterparty, t.note].filter(Boolean).join('<span class="sep"></span>')}</span>
-      </div>
-      <div class="focus__right">${right.join('')}</div>
+    <div class="focus__main">
+      ${t.left ? `<span class="focus__timer-line"><i class="focus__dot"></i>${t.left}</span>` : ''}
+      <span class="focus__title">${t.title}</span>
+      <span class="focus__sub">${growth ? t.counterparty : [t.counterparty, t.note].filter(Boolean).join('<span class="sep"></span>')}</span>
+      <span class="focus__sum ${growth ? 'focus__sum--points' : ''}">${t.sum}</span>
     </div>
     <div class="focus__actions">
       <button class="btn ${growth ? 'btn--soft' : 'btn--primary'}" data-act="${t.action}">${t.action}</button>
