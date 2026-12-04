@@ -1045,3 +1045,16 @@ body[data-state="overload"] .focus{margin-bottom:2px}
 /* Знак «А» из макета (LogoCell 40×40) */
 .brand__mark{width:40px;height:40px;flex:0 0 40px;display:inline-flex;align-items:center;justify-content:center;background:none;border-radius:10px;overflow:hidden}
 .brand__mark img{width:40px;height:40px;display:block}
+
+/* Плашка «Срочно · до 16:00» на баннере */
+.focus__timer-line{gap:10px}
+.focus__plate{display:inline-flex;align-items:center;height:20px;padding:0 6px;border-radius:6px;background:#EF3124;color:#fff;font-size:12px;line-height:14px;font-weight:500}
+.focus__left-time{font-size:12px;line-height:14px;font-weight:500;color:#EF3124}
+.focus__dot{display:none}
+.focus--growth .focus__plate{background:rgba(109,59,239,.14);color:#6D3BEF}
+.focus--growth .focus__left-time{color:#6D3BEF}
+
+/* Стрелка у «Показать все» */
+.deals__all-ic{width:16px;height:16px;display:block;color:rgba(4,4,19,.55);transition:transform var(--t-fast) var(--ease)}
+.deals__all:hover .deals__all-ic{color:rgba(3,3,6,.88);transform:translateX(2px)}
+.deals__all span{display:none}
